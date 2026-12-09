@@ -1,6 +1,6 @@
 ! Title: xndeye adblock list of ubo
-! Total Size: 120137
-! Last Modified: 2026-12-09T11:20:32.419420611+08:00
+! Total Size: 120422
+! Last Modified: 2026-12-10T04:04:48.897030196+08:00
 ! Homepage: https://github.com/xndeye/adblock_list
 ! Powered by: https://github.com/fordes123/ad-filters-subscriber
 ||rugosaaidman.click^
@@ -3308,6 +3308,7 @@ ad.broadstreetads.com*
 ||static-rtb2.tungtungcdwt.com^
 ||static-rtb2.yieldradius.io^
 ||static-rtb2.yumunmedia.com^
+||intel.thehub.ca^
 ||vmax-ads.fancode.com^
 ||z.miuka.ai^
 ||dmads.dailymotion.com^
@@ -7210,6 +7211,12 @@ affiliatefix.com,altenen.is,babia.to,beermoneyforum.com,cracking.org,craxpro.io,
 .com^|$xmlhttprequest,third-party,domain=vipleague.pm|myflixerz.to|kaido.to|swatchseries.is|hianime.nz|dbsullca.com|hdtodayz.to|hdtoday.cc|myasiantv.ac|footyroom.top|miztv.shop|movieshd.watch|mega4upload.net|vixcloud.co|yuppow.com|animeunity.so|dopebox.to|viprow.nu|animeflv.net|giize.com|hianimez.*|nmac.to|daddyhd.com|daddylive.*|topcinema.*|luckypatchers.com|tvableon.me|tvableon.me|kunmanga.com|anime3rb.com|forcedtoplay.xyz|thedaddy.*|streamlord.com|forcedtoplay.xyz|youtubemp4.to|tinyzonetv.cc|y2mate.*|cuevana.*|dorawatch.net|capo6play.com|hianime.to|dlhd.dad|embedtv.net|asd.homes|mlbbox.me|ico3c.com|hianime.do|watchluna.com|fs6.lol|movielair.cc|seeflix.to|asd.pics|doramasonline.org|kisskh.ovh|vidara.to|vidara.so|familypornhd.com|movish.to|dlhd.pk|jimpenopisonline.online|asd.ink|vidmatrixa.com|vidchampions.com|vidavaca.cc|cineblog001.work|calyro.biz|vidzy.org|french-stream.one|vidarae.live|gasobni.com
 /\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,domain=analdin.com|bestjavporn.com|ero-anime.website|hdpornflix.com|javdock.com|javtiful.com|onscreens.me|supjav.com|thefantazy.com|up4fun.top,third-party
 /\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,domain=love4porn.com|suptube.com|upload-pics.com,~third-party
+katu.com##div[class^="style_medTopAdsWrapper_"]
+katu.com##div[class*="AdWrapper"]
+katu.com##div[class^="RightRailPanelAd_"]
+||namepros.com/js/npts/npads/
+||namepros.com/js/np/advertising.js
+namepros.com##a[href][target="_blank"][id^="_xfUid-"]
 crackrelease.com##.elementor-widget-crui-ad-slot
 crackrelease.com##.inline-single-ad
 ||cdn.peacocktv.com/mm/master.psf
@@ -7220,12 +7227,6 @@ macosicons.com##.bsa-banner-ad
 macosicons.com##.bsa-sticky-wrapper
 goal.com##.fco-venue-widget.fco-third-party-iframe
 ||stay22.com/embed/gm?$third-party
-kaa.lt###page-ad-shield
-kaa.lt###ad-player-cover
-||kaa.lt/csc/nxtraw.js
-||krussdomi.com/boom.html
-||krussdomi.com/kboom.html
-||worker.kaa.lt/cat
 ||gasakcdn.pages.dev/dust.js
 ||abratec.com.br/core/ads.js
 spanishdict.com##div[data-testid="headwordAndQuickdefContainer"] > div[class]:has(> div#sdICVPrimisVideoAdContainer > div.video-ad)
@@ -7357,9 +7358,9 @@ techblog.sdstudio.top##.widget-slot:has(a[href^="https://hosting.xyz/"])
 wispbyte.com##.slot-note
 krcrtv.com##div[class*="DisplayAd_"]
 krcrtv.com##div[class^="style_medTopAdsWrapper__"]
-krcrtv.com##div[id^="deeper-dive-container-"]
+katu.com,krcrtv.com##div[id^="deeper-dive-container-"]
 krcrtv.com##div[class^="RightRailTrendingAd_"]
-krcrtv.com##div[class^="Taboola"]
+katu.com,krcrtv.com##div[class^="Taboola"]
 krcrtv.com##div[class*="AdContainer"]
 krcrtv.com##div[class*="AdUnit"]
 mmoculture.com##.mmoc-ad
@@ -9673,6 +9674,7 @@ tradefairdates.com,transfermarkt.*##.werbung
 ||www.techpowerup.com/reviyuu/
 fetishshrine.com,pornwhite.com,sleazyneasy.com,wankoz.com##div[data-banner]
 kdramahood.com##div[style=" height:230px"]
+katu.com,whatsonstage.com##div[class*="AdContainer"]
 pixlr.com##body > #right-space
 ||popin.cc/ads/
 hentai-sharing.net###ads300_250-widget-2
@@ -9943,6 +9945,7 @@ u18chan.com##div[class^="ad_banner"]
 sofurry.com###sf-ads
 simsdom.com##div[id^="adv"]
 raider.io##.rio-zone
+games.metro.us,games.miamiherald.com,katu.com##div[class^="DisplayAd_"]
 globalnews.ca##.c-posts__ad
 topstreams.info##.ui-widget-overlay
 topstreams.info##.ui-widget-content
@@ -10362,6 +10365,7 @@ bloomberg.com,speedtest.net##div[data-ad-placeholder]
 fuqer.com,player.javout.net,tokyomotion.net###nuevoa
 hdzog.com,myhentaigallery.com,voyeurhit.com##.footer-banners
 xozilla.com##.right-video-dvertisement
+namepros.com,theoutline.com##div[data-campaign]
 gsmarena.com###subHeader2
 spigotmc.org##div[id^="Sponsors"]
 sporcle.com##body .ad-hide
@@ -10684,8 +10688,15 @@ myabandonware.com#$##content > .box.metas > .gameData { width: 100% !important; 
 10tv.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,cbs8.com,firstcoastnews.com,fox43.com,fox61.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,krem.com,ksdk.com,ktvb.com,kvue.com,localmemphis.com,myfoxzone.com,newscentermaine.com,newswest9.com,thv11.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,wkyc.com,wltx.com,wnep.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwltv.com,wzzm13.com##.grid > div.grid__section_theme_below-article:has(> div.grid__content div.grid__module-sizer_name_ad)
 10tv.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,cbs8.com,firstcoastnews.com,fox43.com,fox61.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,krem.com,ksdk.com,ktvb.com,kvue.com,localmemphis.com,myfoxzone.com,newscentermaine.com,newswest9.com,thv11.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,wkyc.com,wltx.com,wnep.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwltv.com,wzzm13.com##.grid__cell[data-columns]:has(> .grid__module:only-child > .grid__module-sizer_name_ad)
 10tv.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,cbs8.com,firstcoastnews.com,fox43.com,fox61.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,krem.com,ksdk.com,ktvb.com,kvue.com,localmemphis.com,myfoxzone.com,newscentermaine.com,newswest9.com,thv11.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,wkyc.com,wltx.com,wnep.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwltv.com,wzzm13.com##.grid__module:has(> .grid__module-sizer_name_ad)
+kaa.lt###page-ad-shield
+kaa.lt###ad-player-cover
+||kaa.lt/csc/nxtraw.js
+||krussdomi.com/boom.html
+||krussdomi.com/kboom.html
+||worker.kaa.lt/cat
 /300x250*.html|$subdocument,domain=kaa.lt|kaa.*
 /_nuxt/*.js?$script,domain=kaa.lt|kaa.*
+kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
 kaa.lt,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
 torrentgalaxy.mx,torrentgalaxy.to##a[href*="?"][href*="="] img[data-src="bin"]
 puzzle-aquarium.com,puzzle-battleships.com,puzzle-binairo.com,puzzle-bridges.com,puzzle-chess.com,puzzle-dominosa.com,puzzle-futoshiki.com,puzzle-galaxies.com,puzzle-heyawake.com,puzzle-hitori.com,puzzle-jigsaw-sudoku.com,puzzle-kakurasu.com,puzzle-kakuro.com,puzzle-killer-sudoku.com,puzzle-light-up.com,puzzle-lits.com,puzzle-loop.com,puzzle-masyu.com,puzzle-minesweeper.com,puzzle-nonograms.com,puzzle-norinori.com,puzzle-nurikabe.com,puzzle-pipes.com,puzzle-shakashaka.com,puzzle-shikaku.com,puzzle-shingoki.com,puzzle-skyscrapers.com,puzzle-slant.com,puzzle-star-battle.com,puzzle-stitches.com,puzzle-sudoku.com,puzzle-tapa.com,puzzle-tents.com,puzzle-thermometers.com,puzzle-words.com##.ad-options
@@ -10831,26 +10842,28 @@ livetv.sx##td:has(> table:only-child > tbody:only-child > tr:only-child > td:onl
 livetv.sx##td:has(> table:only-child > tbody:only-child > tr:first-child + tr:last-child > td > br:first-child + script + iframe[src^="//ads.livet"]:last-child)
 ||ii.apl*.me/js/pop.js
 me##body[bgcolor="#000000"] > div[id="adbtm"][style^="position: fixed;"]
-xhplus.live##.thumb-list > div[class^="thumbContainer-"]
-xhamster.com,xhamster46.desi,xhplus.live##.xplayer > div.xh-helper-hidden + div[class*="-hover-menu"]
+xhplus.live,xhwebsite.com##.thumb-list > div[class^="thumbContainer-"]
+xhamster.com,xhamster46.desi,xhplus.live,xhwebsite.com##.xplayer > div.xh-helper-hidden + div[class*="-hover-menu"]
 xhamster46.desi,xhplus.live##.thumb-list__item:has(> div[class*="skeleton-"])
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-nav-item-id="cams"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.layoutPage [class*="Fk-"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="premium-n-overlay"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.top-menu div[data-item] > a[target="_blank"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="ts-init"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-role="promo-messages-wrapper"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="clipstore-bottom"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="widget-section"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="cam-wgt"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="pauseSpotContainer"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="containerBottomSpot"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##a[href^="https://faphouse.com/"]
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div.xp-banner-bottom
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.traffic-stars
-xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="sp-b"]
-&spotPageType=$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live
-.json?status=null&message=request$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-nav-item-id="cams"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.layoutPage [class*="Fk-"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="premium-n-overlay"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.top-menu div[data-item] > a[target="_blank"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="ts-init"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-role="promo-messages-wrapper"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="clipstore-bottom"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="widget-section"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="cam-wgt"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="pauseSpotContainer"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##[class^="yld-pc"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="containerBottomSpot"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##a[href^="https://faphouse.com/"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div.xp-banner-bottom
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.traffic-stars
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.video-thumb[class*="__look-like-item"]
+xhwebsite.com,xhplus.live,xhamster46.desi,tr.myxh.today,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="sp-b"]
+&spotPageType=$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live|xhwebsite.com
+.json?status=null&message=request$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live|xhwebsite.com
 ||go.xhamsterlive.com/api/models$third-party
 /api/models/vast?
 /api/models/*^domain=xhamster
@@ -16035,6 +16048,7 @@ browsershots.org#@#.advert_area
 ||1adda2699c.com^
 ||1asb.com^
 ||1ato.com^
+||1b5tep3woe22y454vj.rest^
 ||1bots.top^
 ||1c9ec783af.com^
 ||1ccbt.com^
@@ -16103,6 +16117,7 @@ browsershots.org#@#.advert_area
 ||27c5hkn9lmv5umxlroxmyp5uw6.cfd^
 ||29y7be9g7unipo3em8nf7jqv11l51iflxu.cfd^
 ||2aefgbf.de^
+||2chwnproo94hqbwzyk.cfd^
 ||2cnjuh34jbman.com^
 ||2cw6hbrkoonzr7m3j5n.cfd^
 ||2d22c745f0.com^
@@ -16155,6 +16170,8 @@ browsershots.org#@#.advert_area
 ||3pkf5m0gd.com^
 ||3q71nx23ewrl482z7jbnx.cfd^
 ||4171ea7508.com^
+||41yrolo837ewwb72un48.cfd^
+||42zfpbz4bj3n1to7264n.rest^
 ||43429a7552.com^
 ||43ors1osh.com^
 ||44216f3fdf.com^
@@ -16179,6 +16196,7 @@ browsershots.org#@#.advert_area
 ||4p74i5b6.de^
 ||4pqlpibcjom1tbf331nz.rest^
 ||4puzh1khwkuovbr9ipujmtf.cfd^
+||4strokemedia.com^
 ||4v9oc84lv4p8lpt.cfd^
 ||4wnetwork.com^
 ||4xfreedom.com^
@@ -16649,6 +16667,8 @@ browsershots.org#@#.advert_area
 ||adsensecamp.com^
 ||adsensecustomsearchads.com^
 ||adserv.mobi^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserverplus.com^
 ||adserverpub.com^
 ||adservicemedia.dk^
@@ -16851,6 +16871,7 @@ browsershots.org#@#.advert_area
 ||ahfzarmewfrwz.space^
 ||ahhgpywevknoz.com^
 ||ahmjsgdscgzkp.online^
+||ahpmsygvnzssy.site^
 ||ahscdn.com^
 ||ahsgkxnrvys.com^
 ||ahsolqaw.in^
@@ -17064,6 +17085,7 @@ browsershots.org#@#.advert_area
 ||amiqwtlfnnihi.space^
 ||amirprinkskineses.cyou^
 ||amkdipsafdpo.in^
+||ammrtmvuuasbg.site^
 ||amntx1.net^
 ||amon1.net^
 ||amongstmask.com^
@@ -17080,6 +17102,7 @@ browsershots.org#@#.advert_area
 ||amullainvised.com^
 ||amunfezanttor.com^
 ||amusedanswer.com^
+||amusedaspen.mobi^
 ||amusedaster.me^
 ||amuseddish.com^
 ||amusedflower.info^
@@ -17104,6 +17127,7 @@ browsershots.org#@#.advert_area
 ||anantercarpi.cyou^
 ||anastasia-international.com^
 ||anaudiaottawasjewish.cyou^
+||ancewtvpcexep.space^
 ||anchored-hold.com^
 ||anchusasquillafoibles.cyou^
 ||ancient-pipe.com^
@@ -17123,6 +17147,7 @@ browsershots.org#@#.advert_area
 ||anfclnzyegrtz.space^
 ||angasarum.cyou^
 ||angatholed.click^
+||angevinberidesinners.cyou^
 ||angularpoppyrobbing.com^
 ||angulusbarfly.cfd^
 ||anhwdbb.com^
@@ -17154,6 +17179,7 @@ browsershots.org#@#.advert_area
 ||answergoners.click^
 ||ansxwfkltrmyj.site^
 ||anteaterdriftrecast.com^
+||antelopespice.com^
 ||anthemoutbackwrought.com^
 ||antholagerstinted.cfd^
 ||antiadblocksystems.com^
@@ -17326,6 +17352,7 @@ browsershots.org#@#.advert_area
 ||ashcdn.com^
 ||ashiestoverfit.rest^
 ||ashrafiundined.com^
+||ashsreaqj.in^
 ||ashtraysuburb.com^
 ||ashturfchap.com^
 ||asialogger.com^
@@ -17408,6 +17435,7 @@ browsershots.org#@#.advert_area
 ||attacksveteran.com^
 ||attempttensionfrom.com^
 ||attentionantecedentsuperb.com^
+||attentivedetail.com^
 ||attentivetorches.com^
 ||atticequiles.com^
 ||attirecideryeah.com^
@@ -17614,6 +17642,7 @@ browsershots.org#@#.advert_area
 ||bakteso.ru^
 ||balancedpasta.info^
 ||balancedsuppercreed.com^
+||balancedtrail.pro^
 ||balaraoequinia.cyou^
 ||balboadighted.cfd^
 ||baleicleektrickle.cfd^
@@ -17635,6 +17664,7 @@ browsershots.org#@#.advert_area
 ||banchibipack.com^
 ||bandiedtitanyl.com^
 ||banditsschmitz.cyou^
+||bandpecmolf.in^
 ||bangepresawentle.cfd^
 ||banhq.com^
 ||bankerconcludeshare.com^
@@ -17664,6 +17694,7 @@ browsershots.org#@#.advert_area
 ||basaltshelldog.com^
 ||basculegybed.com^
 ||baskspowterschrome.cyou^
+||bassusillamon.com^
 ||batcrack.icu^
 ||batesprangpanary.cyou^
 ||bathepoliteness.com^
@@ -17712,6 +17743,7 @@ browsershots.org#@#.advert_area
 ||bdnstkfqsxmtv.online^
 ||bdnyvpvxirgxq.space^
 ||bdogahnepyaqc.website^
+||bdprbzxmmigaj.online^
 ||bdrykffavezxq.website^
 ||bduchjoydmnjx.site^
 ||bdutrfpls.com^
@@ -17819,6 +17851,7 @@ browsershots.org#@#.advert_area
 ||bestrevenuenetwork.com^
 ||bestridrabbleunhope.cfd^
 ||bestsizeservice.top^
+||bestzebra.mobi^
 ||betads.xyz^
 ||betafot.com^
 ||beterrakionan.com^
@@ -17899,6 +17932,7 @@ browsershots.org#@#.advert_area
 ||bightedbawke.cfd^
 ||bigrourg.net^
 ||bihunekus.com^
+||bijaomnium.com^
 ||bijoussolum.com^
 ||bikiewayman.click^
 ||bikiniscoproseendmost.cyou^
@@ -17914,6 +17948,7 @@ browsershots.org#@#.advert_area
 ||bindirect.click^
 ||binioudaikers.cyou^
 ||binioumusales.rest^
+||biniouspaeingcraie.cyou^
 ||binomlink.com^
 ||binomnet3.com^
 ||binslinda.rest^
@@ -17942,6 +17977,7 @@ browsershots.org#@#.advert_area
 ||bithow.com^
 ||bitonalentity.rest^
 ||bitsfagald.com^
+||bitter-committee.pro^
 ||bittiersuspect.com^
 ||bizographics.com^
 ||bizosama.com^
@@ -18074,6 +18110,7 @@ browsershots.org#@#.advert_area
 ||bobosrcazjisr.site^
 ||bobsleddomesticglandular.com^
 ||bocardocalfs.rest^
+||bocardosunlet.cyou^
 ||bocciesbinderstraced.cfd^
 ||bocciuncost.cyou^
 ||bocksglenoid.cfd^
@@ -18093,6 +18130,7 @@ browsershots.org#@#.advert_area
 ||boleticchartssalvage.cfd^
 ||bolivarsharns.click^
 ||bollingpatties.com^
+||bollsflorae.com^
 ||bollyocean.com^
 ||bolsterate.net^
 ||boltepse.com^
@@ -18199,6 +18237,7 @@ browsershots.org#@#.advert_area
 ||brassespernine.com^
 ||bravecoral.com^
 ||bravefork.com^
+||bravejersey.mobi^
 ||braverybreezebinding.com^
 ||braveryriftraining.com^
 ||brazilhaycock.com^
@@ -18211,6 +18250,7 @@ browsershots.org#@#.advert_area
 ||breechesbiddingratification.com^
 ||breesslidedliney.cfd^
 ||breezybamboo.com^
+||breezyfoam.pro^
 ||breezyiron.biz^
 ||breezyiron.mobi^
 ||breezyiron.org^
@@ -18265,6 +18305,7 @@ browsershots.org#@#.advert_area
 ||browstempearl.click^
 ||brpjhyovttcxc.site^
 ||brrindeed.com^
+||brsjkcfysdulk.website^
 ||bruciteawreak.rest^
 ||brufhofuqssqt.website^
 ||bruinsabby.com^
@@ -18292,6 +18333,7 @@ browsershots.org#@#.advert_area
 ||bswqyslbywgid.website^
 ||bswsvhcprvwef.site^
 ||bt2pt.com^
+||btnpwfgckcgxv.site^
 ||btofpfgxcy.com^
 ||btroakqtstykg.site^
 ||bttejamyle.com^
@@ -18334,6 +18376,7 @@ browsershots.org#@#.advert_area
 ||bulletytwi.com^
 ||bullionglidingscuttle.com^
 ||bullionyield.com^
+||bullseye.backbeatmedia.com^
 ||bulrev.com^
 ||bulrushwaltzes.click^
 ||bultroosted.rest^
@@ -18377,6 +18420,7 @@ browsershots.org#@#.advert_area
 ||bvfsnsergosec.space^
 ||bvlydvlcondll.website^
 ||bvmcdn.net^
+||bvot9hruq9h2i39gi35h35hk.cfd^
 ||bvpicpsbasens.site^
 ||bvtpk.com^
 ||bvuirtssqqhp.com^
@@ -18415,6 +18459,7 @@ browsershots.org#@#.advert_area
 ||bywiuyaeje.com^
 ||bywsijvjatyfp.space^
 ||bzeospwyuungc.site^
+||bzkqqzlolmabt.space^
 ||bzltavhalapzv.online^
 ||bznccvjyscopc.site^
 ||bzpnhlysdnfmq.com^
@@ -18513,14 +18558,17 @@ browsershots.org#@#.advert_area
 ||carceagrowel.com^
 ||cardiganpalmreconcile.com^
 ||cardinaltangible.com^
+||cardolanode.rest^
 ||careencallot.com^
 ||carefulbasket.com^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
+||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
 ||carettareagent.com^
 ||cargueddasewechummer.cyou^
+||cariamablens.com^
 ||caribanpitmans.com^
 ||caringalloy.com^
 ||caringcoyote.com^
@@ -18562,6 +18610,7 @@ browsershots.org#@#.advert_area
 ||casualviolet.com^
 ||casualyarn.com^
 ||casumoaffiliates.com^
+||catalanpealed.rest^
 ||catchedegyptcoccyx.cyou^
 ||catfvjtimrvt.com^
 ||cathaytrash.com^
@@ -18594,6 +18643,7 @@ browsershots.org#@#.advert_area
 ||ccc8wtwgthm2o14jz3uglp4v3h.cfd^
 ||ccc9c93083.com^
 ||ccgateway.net^
+||ccgxcffdfbpql.website^
 ||ccjovpaykphsy.space^
 ||ccjzuavqrh.com^
 ||cckwyashiro.cyou^
@@ -18754,6 +18804,7 @@ browsershots.org#@#.advert_area
 ||checkm8.com^
 ||cheerfulanimal.com^
 ||cheerfulbubble.org^
+||cheerfulcanoe.com^
 ||cheerfulridge.com^
 ||cheerysad.pro^
 ||cheesydrinks.com^
@@ -18815,6 +18866,7 @@ browsershots.org#@#.advert_area
 ||chukchipias.com^
 ||chulpathrangreprise.cyou^
 ||churchkhela.site^
+||churllouies.click^
 ||churromisos.com^
 ||chutvenus.com^
 ||chymiadolors.com^
@@ -18876,6 +18928,7 @@ browsershots.org#@#.advert_area
 ||classicfern.com^
 ||classicraven.com^
 ||clbjmp.com^
+||clcgdkhhajjpk.site^
 ||clcktrck.com^
 ||clean.gg^
 ||cleanmediaads.com^
@@ -19040,6 +19093,7 @@ browsershots.org#@#.advert_area
 ||colloidsaga.click^
 ||cololaquarry.click^
 ||colonistnobilityheroic.com^
+||colorfulalmond.com^
 ||colorfuleconomy.pro^
 ||colorfulsunset.com^
 ||colossalanswer.com^
@@ -19189,6 +19243,7 @@ browsershots.org#@#.advert_area
 ||costulasqrt.com^
 ||coterekey.cfd^
 ||cotorocarnate.cyou^
+||cottedepiglot.com^
 ||cotttortor.cyou^
 ||cotypesmalabar.cfd^
 ||cotypuetvyooy.site^
@@ -19296,6 +19351,7 @@ browsershots.org#@#.advert_area
 ||crimsonserene.com^
 ||crippletouret.com^
 ||crisistuesdayartillery.com^
+||crispwaltz.com^
 ||cristochris.com^
 ||critchbludger.com^
 ||crittereasilyhangover.com^
@@ -19350,7 +19406,9 @@ browsershots.org#@#.advert_area
 ||crystalgrass.com^
 ||csegfocgjhjon.space^
 ||cshhplnhcmhrj.site^
+||cslidleiosomh.site^
 ||csnfevdbreypv.space^
+||csotbarel.com^
 ||csrdkodlodbyc.website^
 ||cssigfilepace.cyou^
 ||cstqwzdchkjvn.site^
@@ -19364,6 +19422,7 @@ browsershots.org#@#.advert_area
 ||ctcdwm.com^
 ||ctengine.io^
 ||ctfgamond.cfd^
+||ctiadkqkoo.in^
 ||ctilbtmqntkyr.site^
 ||ctivhrirkajdq.website^
 ||ctjhzfsbktyos.website^
@@ -19388,6 +19447,7 @@ browsershots.org#@#.advert_area
 ||cuddlybeside.com^
 ||cuddyzuleika.cfd^
 ||cueaozvqsakbnv.com^
+||cuescucnipxdt.online^
 ||cufmmuhibj.in^
 ||cuissenwardage.rest^
 ||cujbogle.click^
@@ -19580,7 +19640,9 @@ browsershots.org#@#.advert_area
 ||dcennnmyxxefo.site^
 ||dcff90fa75.com^
 ||dcjgqlosvpdaiq.com^
+||dckfckkunzgem.space^
 ||dcnokhoxriblg.online^
+||dcnvxtguidlpz.online^
 ||dcqhleybjgzpr.site^
 ||dcrkcouaaazil.space^
 ||dcrrffmhvhgfw.space^
@@ -19713,6 +19775,7 @@ browsershots.org#@#.advert_area
 ||depleterefutation.com^
 ||deployads.com^
 ||deployskind.com^
+||deportevees.com^
 ||deposallowsingobloquy.cyou^
 ||deprorigan.click^
 ||depthschokedirected.com^
@@ -19776,6 +19839,8 @@ browsershots.org#@#.advert_area
 ||dhoagmnzufhgh.site^
 ||dhootiepawed.com^
 ||dhpmovkvy.com^
+||dhqjbdieelwmk.space^
+||dhqnjmgvgmnmf.space^
 ||dhxmhdftrsqkv.space^
 ||dhzpxeelmcuae.website^
 ||diacocametopae.cfd^
@@ -19929,6 +19994,7 @@ browsershots.org#@#.advert_area
 ||dmrtx.com^
 ||dmsik.com^
 ||dmtxcjmbjdtio.space^
+||dmxnlghzkltjk.site^
 ||dmzjmp.com^
 ||dmztddoxovori.space^
 ||dnaeqetctk.com^
@@ -20020,6 +20086,8 @@ browsershots.org#@#.advert_area
 ||dqxwljlck.com^
 ||drab-week.com^
 ||drabimprovement.com^
+||dragonflybirch.pro^
+||dragonflypond.biz^
 ||dragstergibletshaded.com^
 ||drammeshuttleplace.cyou^
 ||draperyrevolvertiara.com^
@@ -20038,6 +20106,7 @@ browsershots.org#@#.advert_area
 ||driftycanchi.click^
 ||drimquop.com^
 ||drinkspitlikecrony.cyou^
+||driveldeino.com^
 ||driverhugoverblown.com^
 ||drivewayilluminatedconstitute.com^
 ||drizzleplanet.com^
@@ -20047,11 +20116,13 @@ browsershots.org#@#.advert_area
 ||droolyanosia.cyou^
 ||drouthprosy.rest^
 ||droyltriodes.cyou^
+||drrtrwiaeijti.site^
 ||drtjzmceapgik.space^
 ||drtvapwd.com^
 ||drugstoredemuretake.com^
 ||druukbmuzoqxx.site^
 ||dry-contact.com^
+||drycoaldevovekenai.cfd^
 ||dryfoottakins.cyou^
 ||dryperception.com^
 ||dryzwmskikisl.site^
@@ -20170,6 +20241,7 @@ browsershots.org#@#.advert_area
 ||dudyetoknndrw.online^
 ||duendesmolest.com^
 ||duepose.com^
+||duetsyapping.cyou^
 ||dufixen.com^
 ||dugzikkif.in^
 ||dukhntrona.rest^
@@ -20253,6 +20325,7 @@ browsershots.org#@#.advert_area
 ||eaglequartz.pro^
 ||ealariiuckkig.site^
 ||eamdorayfscon.website^
+||eamnfbulxcxwi.site^
 ||eapyorpqsofux.website^
 ||earbossysavvy.com^
 ||eardepth-prisists.com^
@@ -20384,6 +20457,7 @@ browsershots.org#@#.advert_area
 ||ehrydnmdoe.com^
 ||eidolicresigns.cfd^
 ||eidolicskinful.cyou^
+||eifunkzdkfpjx.website^
 ||eightslaired.click^
 ||eigzldopocmhs.online^
 ||eiixtnogpnebt.site^
@@ -20410,6 +20484,7 @@ browsershots.org#@#.advert_area
 ||ejvuppeygvigv.website^
 ||ejwrttytszbph.space^
 ||ekamsply.com^
+||ekbpgngzkbvzr.online^
 ||ekergreases.cyou^
 ||ekfprymuqagfe.space^
 ||ekfsaqijlvpqm.site^
@@ -20510,6 +20585,7 @@ browsershots.org#@#.advert_area
 ||encrwgzuzdzni.space^
 ||encyclopediaskilled.com^
 ||encystseverwho.rest^
+||endazehotta.com^
 ||endlesshandbaglinked.com^
 ||endorico.com^
 ||endorseprovisional.com^
@@ -20527,6 +20603,7 @@ browsershots.org#@#.advert_area
 ||enjailyakked.rest^
 ||enjoinsrebiterecoct.cyou^
 ||enkovpozogqax.online^
+||enlistfogyishfz.cyou^
 ||enlor.xyz^
 ||enmvagnhdfann.online^
 ||ennerveflorianyuh.cyou^
@@ -20608,9 +20685,11 @@ browsershots.org#@#.advert_area
 ||erfumescomyma.org^
 ||erhwolcgs.com^
 ||erianswarmysyruped.cfd^
+||eringogleba.rest^
 ||erkebopmeaner.cyou^
 ||erlclick.com^
 ||ermbrzleqvrni.site^
+||ern7853ruxeghm.cfd^
 ||ero-advertising.com^
 ||erogenypiddler.click^
 ||erotemegaurs.cyou^
@@ -20657,6 +20736,7 @@ browsershots.org#@#.advert_area
 ||eucztfyfooswmy.com^
 ||eudaparuria.com^
 ||eufwayegexdjs.online^
+||eugwdbfdmqvjo.website^
 ||euiyudfbgdkdd.space^
 ||eujgdrvqhgrpv.site^
 ||eunow4u.com^
@@ -20760,6 +20840,7 @@ browsershots.org#@#.advert_area
 ||eyereturn.com^
 ||eyeviewads.com^
 ||eyreknagged.rest^
+||eyvhkgxjppfai.online^
 ||eywiwuhxrfdnb.online^
 ||eyxcwfeyerubn.online^
 ||ezcgojaamg.com^
@@ -20782,6 +20863,7 @@ browsershots.org#@#.advert_area
 ||f9op3qm6hjpej95.cfd^
 ||fa7e69f2d7.com^
 ||fabhufgoqumwk.space^
+||fableport.quest^
 ||fabsdpmdvtikm.site^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
@@ -20806,6 +20888,7 @@ browsershots.org#@#.advert_area
 ||fagidsflbophd.site^
 ||faillouvre.com^
 ||faintestlogic.com^
+||fairacorn.pro^
 ||fairalley.biz^
 ||fairpatch.com^
 ||faisanbiotype.cfd^
@@ -20883,6 +20966,7 @@ browsershots.org#@#.advert_area
 ||fctoeeyynhifl.space^
 ||fcugvxzvrbmcp.website^
 ||fcvtezfmexnfw8im66btwx.cfd^
+||fdusyjfvfodrs.online^
 ||fdvnjghyybnsu.website^
 ||fearful-courage.pro^
 ||febfcujk.com^
@@ -20942,6 +21026,7 @@ browsershots.org#@#.advert_area
 ||ffiahobjyrbzoc.com^
 ||ffioqroftkjpl.online^
 ||ffluhsrpb.com^
+||ffqgtidplpywd.website^
 ||ffrwkoaz.com^
 ||ffsnkkngsutg.com^
 ||fgabkdfzadlbv.space^
@@ -21077,6 +21162,7 @@ browsershots.org#@#.advert_area
 ||floytdimmit.com^
 ||flpofepbkcqdw.com^
 ||flsdxnihnyv.com^
+||flsjfbczfd.com^
 ||flsrv.net^
 ||fluffydaidle.rest^
 ||fluffytracing.com^
@@ -21102,6 +21188,7 @@ browsershots.org#@#.advert_area
 ||fnsuorqgbtkqqt.com^
 ||fnudeewhputcs.com^
 ||foamierazotin.cfd^
+||foamilyreif.com^
 ||focallysufism.com^
 ||focipalaeic.com^
 ||focusameneducation.com^
@@ -21115,6 +21202,7 @@ browsershots.org#@#.advert_area
 ||foliumstarp.com^
 ||followmurmuringsquealing.com^
 ||fond-obligation.pro^
+||fondlehiring.com^
 ||fondstudy.com^
 ||fonduepinned.cfd^
 ||foodieblogroll.com^
@@ -21166,6 +21254,7 @@ browsershots.org#@#.advert_area
 ||foyerspolaxis.rest^
 ||foygxqssabtjs.website^
 ||fpadserver.com^
+||fpcjqqngjusnf.website^
 ||fpgedsewst.com^
 ||fpiizbxejagwk.site^
 ||fpiojnqa.in^
@@ -21184,6 +21273,7 @@ browsershots.org#@#.advert_area
 ||fqadcwyr.com^
 ||fqgogpouhtjlp.space^
 ||fqikownbkcti.com^
+||fqjrzncbizzqs.website^
 ||fqjykbut.com^
 ||fqnmegffvlejy.online^
 ||fqqwubotkwynt.site^
@@ -21363,6 +21453,7 @@ browsershots.org#@#.advert_area
 ||fzyqscxscmcsv.online^
 ||g2288.com^
 ||g2afse.com^
+||g37c2m9erpb8lxwm.cfd^
 ||g3r42nupq17ii6xt.rest^
 ||g7ow7zvyqzvmufkve4.cfd^
 ||g8tor.com^
@@ -21372,6 +21463,7 @@ browsershots.org#@#.advert_area
 ||gadmagckfy.com^
 ||gadnsohyud.com^
 ||gadspmz.com^
+||gaegtotjhnkpg.website^
 ||gaffersarieskillock.cfd^
 ||gaffprismed.com^
 ||gafglmrhuwikh.website^
@@ -21525,6 +21617,7 @@ browsershots.org#@#.advert_area
 ||gevibbbwgpaxy.space^
 ||gevsjcgxtqzlg.website^
 ||gewvtnyakcqcv.space^
+||gewyxgbxwpgba.site^
 ||gezboykdrvjmb.space^
 ||gfbviaqzbchub.website^
 ||gfecelpidcukf.site^
@@ -21558,6 +21651,7 @@ browsershots.org#@#.advert_area
 ||ghesscopsy.com^
 ||ghettotibiale.cfd^
 ||ghhtmtvrmwhkj.site^
+||ghipfsfzogdjv.online^
 ||ghiscausae.com^
 ||ghjlpclugjg.com^
 ||ghlaqjsboxryn.website^
@@ -21584,6 +21678,7 @@ browsershots.org#@#.advert_area
 ||giftedlemon.com^
 ||gifwefhnbvxvc.space^
 ||gigasbeparchsaucers.cfd^
+||giggegustful.click^
 ||gigglegrowlworrisome.com^
 ||giglotakenesdepucel.cfd^
 ||gildersclashee.com^
@@ -21624,9 +21719,11 @@ browsershots.org#@#.advert_area
 ||glaringregister.com^
 ||glassedflogs.click^
 ||glassmilheart.com^
+||glaukefarrandmerited.cfd^
 ||glauracerb.cfd^
 ||glazereeks.com^
 ||glazingretentionupcoming.com^
+||glazyglutoid.click^
 ||glbtrk.com^
 ||gldpkxwsmtfzv.online^
 ||gldrdr.com^
@@ -21865,6 +21962,7 @@ browsershots.org#@#.advert_area
 ||grufffeelimitation.com^
 ||grunthpuzzles.com^
 ||gruwiqatdpaz.in^
+||grwplpeysxvzk.site^
 ||gryphonprebind.cyou^
 ||grzrttparohgrl.com^
 ||gscontxt.net^
@@ -21919,6 +22017,7 @@ browsershots.org#@#.advert_area
 ||guzbespot.com^
 ||gvbekpgazjwy.com^
 ||gvbneohhgrner.online^
+||gvjfsvqrkfdix.website^
 ||gvkkgyozxagzk.website^
 ||gvpsqmzbelfpr.website^
 ||gvqzvorcuqbq.com^
@@ -21966,11 +22065,13 @@ browsershots.org#@#.advert_area
 ||h1jphpfvn77fvttt2lte3zh65tym7erp6rv.rest^
 ||h22v6zfjmm8vo8zf6.rest^
 ||h2cz11tq47wb4bq.rest^
+||h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd^
 ||h74v6kerf.com^
 ||h7mfhwjzrpzjkq.cfd^
 ||h9wf5rpufrml9gufpic.rest^
 ||habenabray.cfd^
 ||haberdasherycorpse.com^
+||habvxojiokwzm.online^
 ||habzrfabrlscm.online^
 ||hackeempangara.com^
 ||hackmandoddard.com^
@@ -21985,11 +22086,13 @@ browsershots.org#@#.advert_area
 ||hagprepay.cyou^
 ||hagseedtotquot.click^
 ||hai8g.com^
+||haiduckrustics.rest^
 ||hairifqueery.com^
 ||hajiawakens.com^
 ||hakamrabious.rest^
 ||hakluqornnp.in^
 ||halesrevenge.rest^
+||hallboysarcastcamaile.cfd^
 ||halloosreacher.com^
 ||halmfrisii.com^
 ||haltslatestrenay.cyou^
@@ -22036,6 +22139,7 @@ browsershots.org#@#.advert_area
 ||hasardpirana.cyou^
 ||hashabvervel.rest^
 ||hashcounts.com^
+||hasheryunipara.click^
 ||hassletorbited.cyou^
 ||hastatesimnel.com^
 ||hastemanegesneedle.cfd^
@@ -22055,9 +22159,11 @@ browsershots.org#@#.advert_area
 ||havenclick.com^
 ||hawkinsrattly.com^
 ||hawsuffer.com^
+||hazeledkiaat.com^
 ||hb7fo8o4hy81viw.cfd^
 ||hbaxgaeeefobq.site^
 ||hbbpuwchmy.com^
+||hbdrczjk.com^
 ||hbewas.com^
 ||hbibtkmqvicic.online^
 ||hbilduxipykrx.website^
@@ -22098,6 +22204,7 @@ browsershots.org#@#.advert_area
 ||hdksdknlgcnax.online^
 ||hdlcscvhoyuhs.online^
 ||hdqrsretore.com^
+||hdsawcpslveje.online^
 ||hdwolnsltku.com^
 ||hdzegfjk.com^
 ||hdzgwqhkmigeu.space^
@@ -22224,6 +22331,7 @@ browsershots.org#@#.advert_area
 ||highwaycpmrevenue.com^
 ||hihhcbemcpeaq.space^
 ||hiibel.com^
+||hijsygqtfujms.site^
 ||hikfapmropu.in^
 ||hikyjrgtqbkmh.site^
 ||hikzganxmengr.space^
@@ -22257,6 +22365,7 @@ browsershots.org#@#.advert_area
 ||hjunjixcdjgua.space^
 ||hjyrxugsafxvo.site^
 ||hjzfncxfojt.com^
+||hkacxbgdzvnjf.site^
 ||hkvwzgulknuzb.space^
 ||hkyahwfveszws.site^
 ||hlfdmicon.com^
@@ -22314,6 +22423,7 @@ browsershots.org#@#.advert_area
 ||hohlqhbpryedw.space^
 ||hoickpinyons.com^
 ||hoicksimban.rest^
+||hoistedone.click^
 ||hokkuarces.com^
 ||hoksomuptak.net^
 ||hokumboundly.com^
@@ -22385,6 +22495,7 @@ browsershots.org#@#.advert_area
 ||hpioqrjfyas.in^
 ||hpixuuwaonifa.site^
 ||hpjofpfotjfyj.space^
+||hpmbyhkmydnna.space^
 ||hprofits.com^
 ||hpsbiffdokrzo.online^
 ||hpslzsfai.com^
@@ -22397,13 +22508,17 @@ browsershots.org#@#.advert_area
 ||hqlbegmqxxzik.com^
 ||hqscene.com^
 ||hqtnnyqutnncq.space^
+||hqygtrbnpmbqs.site^
+||hrkbmceynrtim.online^
 ||hrkncbjpb.com^
 ||hroycwhhjbijl.site^
 ||hrtye.com^
+||hsanrbxlsbepy.website^
 ||hshxjlmolqarw.space^
 ||hsidzjaffpbjf.website^
 ||hsjcuhxsxvcei.site^
 ||hspehbhzddotk.online^
+||hspoezeqqxuoh.site^
 ||hssecqwjfflcg.online^
 ||hstvlfnnrjgll.space^
 ||hsvujqpzykstr.site^
@@ -22483,8 +22598,10 @@ browsershots.org#@#.advert_area
 ||hwjdnbflipxpz.website^
 ||hwkrktxjawvda.space^
 ||hwkwmwyz.com^
+||hwliphlntwhpk.space^
 ||hwpvqkwhlq.com^
 ||hwrvfohqyxdnur.com^
+||hwsqzawmxacin.site^
 ||hwuwbmjetohwl.online^
 ||hwxpgtjqooywi.space^
 ||hxblqlkaszrwj.site^
@@ -22517,6 +22634,7 @@ browsershots.org#@#.advert_area
 ||hzcyzyqhwsxbr.website^
 ||hzfgijqudwngz.online^
 ||hzhmfexz.com^
+||hzidanyvhkpju.site^
 ||hzjtbzoxkzffd.space^
 ||hzlfnvctaihlw.online^
 ||hznqeqcxqbanh.website^
@@ -22529,6 +22647,7 @@ browsershots.org#@#.advert_area
 ||hzursifgqeeei.website^
 ||hzvskzyyamjmz.online^
 ||i993.com^
+||i9o6icboqphpxbyvw4j4yw1oj9.rest^
 ||iaarvpjzfnbxr.online^
 ||iaburdjxqnwoq.com^
 ||iacchicwhill.com^
@@ -22574,6 +22693,7 @@ browsershots.org#@#.advert_area
 ||idelwxnqptpju.online^
 ||identicalprofile.com^
 ||idetaarchgod.cyou^
+||idfmtxbwztlzi.space^
 ||idfzfafqzoxby.website^
 ||idgnwtjxdpfjn.website^
 ||idjypemjqnivb.space^
@@ -22589,6 +22709,7 @@ browsershots.org#@#.advert_area
 ||iemheyemlbayq.space^
 ||ieutoghvltnyy.space^
 ||ievyixavnjwsf.website^
+||ieyasazuzsyzr.online^
 ||iezxmddndn.com^
 ||ifdnzact.com^
 ||iffkhsuxcxnjv.online^
@@ -22929,6 +23050,7 @@ browsershots.org#@#.advert_area
 ||iuwtsworgzl.com^
 ||iuxrssmctvyft.space^
 ||iuxzyqcwdzbdx.website^
+||iuyyunhabiyab.site^
 ||ivcsmrt.com^
 ||ivcvllwef.com^
 ||iveskiidnuzif.online^
@@ -23011,6 +23133,7 @@ browsershots.org#@#.advert_area
 ||jazzistagallop.com^
 ||jazzyhashes.com^
 ||jbptzpyfnbakb.space^
+||jbqxamdckrprm.online^
 ||jbsotkpqajdfm.website^
 ||jbwj6158e9rbk2cru.cfd^
 ||jbxdfwwnzxlnf.website^
@@ -23019,6 +23142,7 @@ browsershots.org#@#.advert_area
 ||jccvaxsiojjiu.online^
 ||jcgqxfpckqbxyh.com^
 ||jcieycddarkfo.space^
+||jclatnvjsvkkq.site^
 ||jcphi.com^
 ||jcsqmedeywtly.site^
 ||jctboko.rest^
@@ -23080,6 +23204,7 @@ browsershots.org#@#.advert_area
 ||jhjoprqevanwu.website^
 ||jhkrexvvfd.com^
 ||jhloeccwchpee.space^
+||jhlsfiejhiqiji.com^
 ||jhnwr.com^
 ||jhsbawcutdtc.com^
 ||jhynuyazdirph.website^
@@ -23128,9 +23253,11 @@ browsershots.org#@#.advert_area
 ||jkuaxpogro.in^
 ||jkwctrvfhrgdp.space^
 ||jkx1w6el24tb2fbccq2tz8ltehc4j8.cfd^
+||jkzbpttfucrst.site^
 ||jl63v3fp1.com^
 ||jlbvxeeqtbfni.website^
 ||jlgvpllalkpvt.site^
+||jlgxyjrxdxgfe.online^
 ||jlmspraypezct.com^
 ||jlqwtuirzivvo.site^
 ||jlujxipdixrw.com^
@@ -23193,6 +23320,7 @@ browsershots.org#@#.advert_area
 ||jqwprcbgiohuf.site^
 ||jrconttxvpmsz.com^
 ||jrfganttmofth.website^
+||jrglthgz.com^
 ||jrixwxojoccnm.com^
 ||jrnohlmvcrhxy.site^
 ||jrphhccnectet.space^
@@ -23289,11 +23417,13 @@ browsershots.org#@#.advert_area
 ||jxenmqvenubvv.space^
 ||jxfbaoovzzgres.com^
 ||jxhvzsygyzuma.website^
+||jxikxpqnykaqt.website^
 ||jxuvavlvpdsxy.site^
 ||jxuwhxgwftoqv.site^
 ||jxvhaxblryi.com^
 ||jxwdtnaxkogph.space^
 ||jxxrzpvsrjhek.online^
+||jxxyukmojkqcw.online^
 ||jxyygqaqqkjqiu.com^
 ||jyavhwyolfwon.website^
 ||jybuvijsuhyoq.site^
@@ -23341,6 +23471,7 @@ browsershots.org#@#.advert_area
 ||kalwaranorak.cyou^
 ||kalwarpelioma.rest^
 ||kalysisdreep.com^
+||kamasinmunting.com^
 ||kamichigristle.cfd^
 ||kaminari.space^
 ||kaminari.systems^
@@ -23352,6 +23483,7 @@ browsershots.org#@#.advert_area
 ||kanwareyewink.rest^
 ||kaolinoleous.com^
 ||kaqohxojp.in^
+||karamuturney.rest^
 ||kartcalques.rest^
 ||kashgawarning.cfd^
 ||kashimnincomnettier.cfd^
@@ -23413,6 +23545,7 @@ browsershots.org#@#.advert_area
 ||kemrfkegdiiks.com^
 ||kenaimerls.com^
 ||kendosliny.com^
+||kenningbuskinhaikun.cfd^
 ||kentinedafile.org^
 ||keptmarkkaa.cyou^
 ||kepubckokzzgb.online^
@@ -23426,6 +23559,7 @@ browsershots.org#@#.advert_area
 ||kesfktgsfpdqx.site^
 ||kesirxefkvpeb.online^
 ||kesseolluck.com^
+||ketonickitan.com^
 ||kettakihome.com^
 ||kettledroopingcontinuation.com^
 ||kevancoerce.rest^
@@ -23449,18 +23583,22 @@ browsershots.org#@#.advert_area
 ||kfxlykxizqldw.site^
 ||kfxunautuhetp.online^
 ||kgaiqclfyagxh.space^
+||kgbsumkmursvg.website^
 ||kgdvs9ov3l2aasw4nuts.com^
 ||kgfjrb711.com^
 ||kghapauunmnpg.site^
 ||kgkjwsubtad.com^
+||kgmlayxaimbca.space^
 ||kgtiafadgzgdn.website^
 ||kgwjvxldsiwjc.website^
+||kgznvrhgscugx.website^
 ||kh4iuliqqwxztgty1f9mfxpx.cfd^
 ||khellinaufait.cfd^
 ||khetinspeak.cfd^
 ||khifibroin.com^
 ||khpclornceoor.website^
 ||khustile.com^
+||khvatdal.click^
 ||ki6jknr1zj4z2b7fhvx2.rest^
 ||kiblahmafia.com^
 ||kicksstingemoped.cfd^
@@ -23531,6 +23669,7 @@ browsershots.org#@#.advert_area
 ||kmahykmbkzrch.online^
 ||kmfpbvvenjmd.com^
 ||kmlrzaoatmfwg.online^
+||kmnqcucqcbjgl.space^
 ||kmogpmyzqgtgb.website^
 ||kmrgfeduinrr.com^
 ||kmxngwoqxvtus.space^
@@ -23686,6 +23825,7 @@ browsershots.org#@#.advert_area
 ||kxcohulpwpodi.site^
 ||kxgadtlettueg.website^
 ||kxhewlmedyzqe.online^
+||kxrpfwsafwecb.space^
 ||kxvqoctjpdvzy.space^
 ||kyb1q8k9i41np7j.cfd^
 ||kyhoaeuogezsd.website^
@@ -23778,6 +23918,7 @@ browsershots.org#@#.advert_area
 ||lastjobporkmanscalper.cyou^
 ||late-anxiety.com^
 ||latenedkogia.click^
+||latenstept.cfd^
 ||latherachelesscatastrophe.com^
 ||lathiebirdeengooier.cyou^
 ||lathielustly.click^
@@ -23909,6 +24050,7 @@ browsershots.org#@#.advert_area
 ||lgzfuwyecnuml.com^
 ||lhabntmwarric.online^
 ||lhdbsmankcnuj.online^
+||lhdnlwgdflvqr.site^
 ||lhgjmzitcbwvs.online^
 ||lhjitzjduxihz.online^
 ||lhmos.com^
@@ -23950,6 +24092,7 @@ browsershots.org#@#.advert_area
 ||limpingnet.com^
 ||lindseyplcarcer.cyou^
 ||liniyanowhat.cyou^
+||linjeungullpumice.cfd^
 ||linkbuddies.com^
 ||linkexchange.com^
 ||linkhaitao.com^
@@ -23974,6 +24117,7 @@ browsershots.org#@#.advert_area
 ||littenere.cyou^
 ||littlerelease.pro^
 ||liuifwprtsd.com^
+||liujccdscossy.online^
 ||liuspylrbeqgi.website^
 ||livdnkbosjtwv.website^
 ||liveandhadapickup.org^
@@ -23984,6 +24128,7 @@ browsershots.org#@#.advert_area
 ||lixsogzgsehmu.website^
 ||liyylzvvoebjh.site^
 ||lizasrvp.in^
+||ljajnkfbaxqdr.site^
 ||ljgrwaoput.com^
 ||ljjhdgyqjsyr.com^
 ||ljline.com^
@@ -24019,6 +24164,7 @@ browsershots.org#@#.advert_area
 ||lnabew.com^
 ||lndmbdonhmgld.website^
 ||lnk8j7.com^
+||lnkyuvtkam.com^
 ||lnqpirercpmot.site^
 ||loader.netzwelt.de^
 ||loadingscripts.com^
@@ -24056,6 +24202,7 @@ browsershots.org#@#.advert_area
 ||looktotheright.com^
 ||loomingdulbertpolony.cfd^
 ||loopcalsplods.cfd^
+||loopkeelman.rest^
 ||loopme.me^
 ||loosebasis.com^
 ||loosesection.com^
@@ -24094,6 +24241,7 @@ browsershots.org#@#.advert_area
 ||loxitdat.com^
 ||loyal-product.com^
 ||lpcmyzlvyhmko.online^
+||lpezlbsdjtmqb.site^
 ||lpglnmmckehmt.site^
 ||lpmugcevks.com^
 ||lpwfojaerpeqe.online^
@@ -24146,9 +24294,11 @@ browsershots.org#@#.advert_area
 ||lunqzh6czeyzr12v619l7.rest^
 ||luoakoasm.com^
 ||luphmjsczvmgx.online^
+||lurefulteskere.cfd^
 ||lurpktewvsubw.space^
 ||lushescausata.com^
 ||luskunbendbotch.cfd^
+||lususmiskeep.cfd^
 ||luteciaozena.com^
 ||lutuqdbdmicvr.website^
 ||luuming.com^
@@ -24173,6 +24323,7 @@ browsershots.org#@#.advert_area
 ||lwefibfovsxrc.online^
 ||lwgadm.com^
 ||lwjvyd.com^
+||lwjxdyrdgsdyt.site^
 ||lwlrhwnbylwfs.space^
 ||lwmzpddxlumve.com^
 ||lwonclbench.com^
@@ -24190,6 +24341,7 @@ browsershots.org#@#.advert_area
 ||lxumneedyxtta.space^
 ||lxuqpbtfggxls.website^
 ||lxxdiuzxfvylv.site^
+||lxxtrdjylozyq.online^
 ||lxzxdjbukydjs.space^
 ||lycheescarling.click^
 ||lydwvbmwzydky.online^
@@ -24200,6 +24352,7 @@ browsershots.org#@#.advert_area
 ||lyrhgcbvzesii.website^
 ||lyricaljustinewicked.cyou^
 ||lyricslocusvaried.com^
+||lytqfnrrsdfou.space^
 ||lywgyielfwijeu.rest^
 ||lyxyoqxpvurah.website^
 ||lzatwxadvadqz.site^
@@ -24217,6 +24370,7 @@ browsershots.org#@#.advert_area
 ||m32.media^
 ||m4vrux6x88zwc1.cfd^
 ||m5imuxo841blm4oenkg1.cfd^
+||m7vw1ucxrjm7wqvzoiw3n.rest^
 ||m9p22pi97nu1kxel71.cfd^
 ||ma3ion.com^
 ||macacusdame.com^
@@ -24269,6 +24423,7 @@ browsershots.org#@#.advert_area
 ||makercravo.cfd^
 ||makergot.com^
 ||makethebusiness.com^
+||malineunicell.click^
 ||mallumvolupte.com^
 ||malmziodpkto.in^
 ||mamminfinfish.com^
@@ -24329,6 +24484,7 @@ browsershots.org#@#.advert_area
 ||masonerthoria.shop^
 ||massbrag.care^
 ||massellocoszurich.cyou^
+||mastageliftmen.com^
 ||mastagesatrae.cfd^
 ||mastaxdefalk.com^
 ||mastinstungmoreal.com^
@@ -24649,6 +24805,7 @@ browsershots.org#@#.advert_area
 ||mngkcovsxs.com^
 ||mnrlrsrwnebmj.site^
 ||mntzrlt.net^
+||mnwavcxyqpjxx.site^
 ||mnwqxrazafznq.site^
 ||mnxmyozesdeuy.website^
 ||moanfultirls.click^
@@ -24782,6 +24939,7 @@ browsershots.org#@#.advert_area
 ||mrmnd.com^
 ||mrsbengrfwhun.online^
 ||mrtnsvr.com^
+||mruhnnpye.com^
 ||mryntgkhlhtt.com^
 ||mrzxrghekdefe.online^
 ||msads.net^
@@ -24802,6 +24960,7 @@ browsershots.org#@#.advert_area
 ||mtqnbowguf.com^
 ||mtrogqnlvrnzr.online^
 ||mtueecezoqlmx.site^
+||mtwzyemnsdedj.website^
 ||mtywhpvf.com^
 ||mtzoqfipobkdy.online^
 ||muagvlpzigdep.space^
@@ -24885,6 +25044,7 @@ browsershots.org#@#.advert_area
 ||mybofrbyntudu.online^
 ||mycasinoaccounts.com^
 ||myeasetrack.com^
+||myiasisdrawk.com^
 ||myiupltskaxon.online^
 ||mynahsbumpoff.cyou^
 ||mynahsterfez.shop^
@@ -25002,6 +25162,7 @@ browsershots.org#@#.advert_area
 ||neandallthemis.org^
 ||neat-period.com^
 ||neat-price.com^
+||neatbread.com^
 ||neatcosmos.com^
 ||neatpiano.com^
 ||neatwheel.com^
@@ -25066,6 +25227,7 @@ browsershots.org#@#.advert_area
 ||nfo1ug25f7p6pgwebfbbj68o.rest^
 ||nfohuqcivpi.in^
 ||nfr4c95wecmy3g57bc114fu8qnb1422976.cfd^
+||nfvabeljylcrc.space^
 ||nfvlaoizfiucd.site^
 ||nfvpgpsgyeprb.online^
 ||ngadverts.com^
@@ -25117,6 +25279,7 @@ browsershots.org#@#.advert_area
 ||niwrtodujaz.in^
 ||niygalpkoelvu.site^
 ||niyogazinebs.rest^
+||nizzgtdumgznb.space^
 ||njggviw711r3eful.cfd^
 ||njkoiypappleo.website^
 ||njsnjsubmzoly.site^
@@ -25133,8 +25296,10 @@ browsershots.org#@#.advert_area
 ||nkponiwka.com^
 ||nkscdmwetokhv.space^
 ||nkvflnkojyzqs.space^
+||nldmqdvcjfgye.website^
 ||nldusdgdplxzv.space^
 ||nldwwgsmlcfce.site^
+||nlnxnnqqbkaaj.online^
 ||nlpgpqenszxry.space^
 ||nmbjjwotihuad.online^
 ||nmbliikrwcmpw.site^
@@ -25154,6 +25319,7 @@ browsershots.org#@#.advert_area
 ||nnapyihdhyhfu.website^
 ||nneagmdjdshrf.online^
 ||nngtoklcnfrix.space^
+||nnjiqabhbrvas.space^
 ||nnowa.com^
 ||nobbiermamelon.com^
 ||nobbutsnicker.rest^
@@ -25187,6 +25353,7 @@ browsershots.org#@#.advert_area
 ||norkrory.com^
 ||normallydemandedalter.com^
 ||northbridgeads.com^
+||nosfgxwiruacm.site^
 ||nosingsgloom.com^
 ||nostrumclayed.cfd^
 ||notableapple.com^
@@ -25251,6 +25418,7 @@ browsershots.org#@#.advert_area
 ||nsqkxjuxssoop.site^
 ||nswyyllpdhmda.site^
 ||nszmsmmzibuwe.space^
+||ntddmyrpxozxj.website^
 ||ntesgsght.com^
 ||ntjzyxcbsp.com^
 ||ntmunhlaxbsrp.online^
@@ -25276,6 +25444,7 @@ browsershots.org#@#.advert_area
 ||nudnicklasts.com^
 ||nui.media^
 ||nujapjnahfr.in^
+||nujgupzmwcvax.space^
 ||nuksycsshkhxe.space^
 ||null-point.com^
 ||nullingacyls.com^
@@ -25373,6 +25542,7 @@ browsershots.org#@#.advert_area
 ||obeus.com^
 ||obeysatman.com^
 ||obgwvssicmptz.space^
+||obitsunsonsy.com^
 ||obligationpaltryroute.com^
 ||obljulpi.in^
 ||obqadqmi.in^
@@ -25434,6 +25604,7 @@ browsershots.org#@#.advert_area
 ||odsauluxryqyw.online^
 ||oebubal.qpon^
 ||oehpisxqpylve.space^
+||oemojleepbqkd.space^
 ||oenmjrmpcefuy.space^
 ||oeokwelbdyfev.space^
 ||oeqbyhhzlsdvh.site^
@@ -25458,6 +25629,7 @@ browsershots.org#@#.advert_area
 ||ofqsfkuuazohs.space^
 ||ofterdurwanencoder.cfd^
 ||oftoggsfu.in^
+||ofwvdmzbuuuwo.space^
 ||ofzzffiybqnfy.website^
 ||og-ali1.com^
 ||ogavjmydvhvqe.com^
@@ -25503,6 +25675,7 @@ browsershots.org#@#.advert_area
 ||ojbqusfdvccpr.online^
 ||ojbuupgvpxg.com^
 ||ojcsisweajwmf.website^
+||ojdgcwzesivub.website^
 ||ojdryusrugpvp.site^
 ||ojfnmyrme.in^
 ||ojkrmeocm.in^
@@ -25525,6 +25698,7 @@ browsershots.org#@#.advert_area
 ||oko.net^
 ||okoumegastful.com^
 ||okqeqtfitsfpj.website^
+||okqvqfmgjvzun.space^
 ||okrasbj6.de^
 ||oktranhfyfa.com^
 ||okuaribellota.cfd^
@@ -25534,9 +25708,13 @@ browsershots.org#@#.advert_area
 ||olayomad.com^
 ||olbxpblvbldeu.online^
 ||olcbnzjswlnrq.online^
+||oldcounty.pro^
 ||oldestnife.cyou^
+||oldfashioned-friend.pro^
 ||oldpuntel.com^
 ||oleinstrays.rest^
+||oleopapayas.cfd^
+||olesservant.click^
 ||olfalxrmjvnun.site^
 ||olivedinflats.space^
 ||olivedrawer.com^
@@ -25627,6 +25805,7 @@ browsershots.org#@#.advert_area
 ||ooscopyplaypen.click^
 ||oouvhmoxzsevq.online^
 ||oowagydrfcsvv.space^
+||ooziestpegwood.cyou^
 ||op00.biz^
 ||op02.biz^
 ||opbpbhnofjfdr.online^
@@ -25634,6 +25813,7 @@ browsershots.org#@#.advert_area
 ||opdqcdygedsam.site^
 ||opdruqoh.in^
 ||openmindedaching.com^
+||openvelvet.pro^
 ||openwebmp.com^
 ||openx.net^
 ||openxenterprise.com^
@@ -25788,6 +25968,7 @@ browsershots.org#@#.advert_area
 ||outgoingproblem.com^
 ||outgrewunscaly.click^
 ||outhitharbor.com^
+||outlawshilts.click^
 ||outlinedesignateinstalment.com^
 ||outrightphiladelphia.com^
 ||outsoldattaboynosig.cfd^
@@ -25854,6 +26035,7 @@ browsershots.org#@#.advert_area
 ||oylof7t7515yquk9ufm8.rest^
 ||oyo4d.com^
 ||oyotfncssiyfn.online^
+||oyqkuoipkvmxge.com^
 ||ozclmgmwkial.com^
 ||ozkpzubzu.in^
 ||ozonizeardish.cfd^
@@ -25914,6 +26096,7 @@ browsershots.org#@#.advert_area
 ||panaservers.com^
 ||pandastorm.info^
 ||pandieslekach.cyou^
+||panfultopplyunfool.cyou^
 ||pangsoundpayback.com^
 ||pangsymmory.com^
 ||paniscamaroon.cfd^
@@ -25994,6 +26177,7 @@ browsershots.org#@#.advert_area
 ||pcajprlfrlnla.site^
 ||pcaqedtlygwlt.website^
 ||pcktmkfjnkfqm.club^
+||pcljgwojuhgpm.online^
 ||pclk.name^
 ||pcpcg47ycvwxzyuq8fkwu.cfd^
 ||pctlwm.com^
@@ -26075,6 +26259,7 @@ browsershots.org#@#.advert_area
 ||personamaiefic.rest^
 ||pertawee.net^
 ||perulaflights.cfd^
+||perunninon.click^
 ||pervertquaggle.rest^
 ||pesezupdbt.com^
 ||peskycrash.com^
@@ -26098,6 +26283,7 @@ browsershots.org#@#.advert_area
 ||pfrlonhkozhuc.online^
 ||pfstwurybcqnv.space^
 ||pfuichorti.cyou^
+||pgbdsstpoogmj.website^
 ||pgbwwtzfomeonq.com^
 ||pgffyonxlfaz.com^
 ||pggmyriiauwnw.com^
@@ -26114,6 +26300,7 @@ browsershots.org#@#.advert_area
 ||phagwytaso.in^
 ||phaseflotter.cfd^
 ||phasqwoicmiwv.site^
+||phbhylokrllzt.site^
 ||phgivitzvxvmo.website^
 ||phgop1.com^
 ||phicmune.net^
@@ -26142,6 +26329,7 @@ browsershots.org#@#.advert_area
 ||physical-meaning.com^
 ||physicalrole.com^
 ||phytateshagsphalanx.cfd^
+||phytomeunloath.cfd^
 ||phzdqzbytcfhv.site^
 ||pianicnecked.click^
 ||picaraenamour.com^
@@ -26172,6 +26360,7 @@ browsershots.org#@#.advert_area
 ||pinjramoslem.com^
 ||pinklabel.com^
 ||pinnetdor.cfd^
+||pinnysimnelearldom.cyou^
 ||pintleseyedotaltern.cfd^
 ||pinusproviso.click^
 ||pinyltabled.rest^
@@ -26274,6 +26463,7 @@ browsershots.org#@#.advert_area
 ||pleromastopper.cyou^
 ||plexop.net^
 ||plf44ekmjbn8woo.rest^
+||plhalyosdpszk.website^
 ||pliing.com^
 ||plinswjabkgql.com^
 ||plissetox.com^
@@ -26321,6 +26511,7 @@ browsershots.org#@#.advert_area
 ||podgilyprefill.rest^
 ||podsolnu9hi10.com^
 ||podurankodaked.click^
+||podwarecystoid.cfd^
 ||poemaround.cyou^
 ||poemsquack.com^
 ||poetdomnilghau.com^
@@ -26594,6 +26785,7 @@ browsershots.org#@#.advert_area
 ||ptlwmstc.com^
 ||ptmnd.com^
 ||ptnzbnbgllox.com^
+||ptodawfhao.in^
 ||ptougeegnep.net^
 ||ptp22.com^
 ||ptpotldxjajmq.website^
@@ -26685,6 +26877,7 @@ browsershots.org#@#.advert_area
 ||pushelp.pro^
 ||pushflow.net^
 ||pushflow.org^
+||pushify.co^
 ||pushimg.com^
 ||pushinpage.com^
 ||pushking.net^
@@ -26716,6 +26909,7 @@ browsershots.org#@#.advert_area
 ||pwhy8foc2mk7tj6bmw4h6bkgmwyb2tr513.cfd^
 ||pwjkbxkmphibo.website^
 ||pwlsevyawfzfg.site^
+||pwovxltqfrbsz.space^
 ||pwrgrowthapi.com^
 ||pwrrtyfexaenv.site^
 ||pwtbypkmlkisp.online^
@@ -26747,6 +26941,7 @@ browsershots.org#@#.advert_area
 ||pzhmiofpasims.site^
 ||pzjzhawiuvkzuj.com^
 ||pzklpvmtqgraw.space^
+||pzvbzsyayzqya.com^
 ||pzzkyiyiwhfkm.space^
 ||q1c1pmwv6uy5xk3j8rxq6t.cfd^
 ||q1jzkn6l1bxq6roj1bq155io6kgzoqwhpy.cfd^
@@ -26781,6 +26976,7 @@ browsershots.org#@#.advert_area
 ||qcglsbvudqtao.site^
 ||qchwsaevfpimf.website^
 ||qcinj6zhut5j93fzztmo275hgj37rg19gxvrw.cfd^
+||qcjuunzypko6ugw67xt7wmk.rest^
 ||qcjxlauwhdgdf.space^
 ||qckygwnoatdyp.website^
 ||qcmoubaihyvbj.online^
@@ -26810,6 +27006,7 @@ browsershots.org#@#.advert_area
 ||qgpyyoipci.com^
 ||qgxbluhsgad.com^
 ||qgyjjanwpq.com^
+||qhcqmxkxgievx.online^
 ||qhfavakbvvvwc.site^
 ||qhfgcgylczzdq.website^
 ||qhhxkedlkccyh.website^
@@ -26818,6 +27015,7 @@ browsershots.org#@#.advert_area
 ||qhnovopfgmvix.space^
 ||qhoqenofzeckb.online^
 ||qhrwivomdcstb.online^
+||qhulkrjdhkjrl.site^
 ||qhzpduwizz.com^
 ||qiaqiqmddoozl.online^
 ||qibvmomiz.in^
@@ -26825,6 +27023,7 @@ browsershots.org#@#.advert_area
 ||qilathqmosllt.site^
 ||qingolor.com^
 ||qiohgfhvntoyz.space^
+||qipxcokfe.in^
 ||qituduwios.com^
 ||qjlgiblmtxaih.space^
 ||qjlwjjggqcoj.com^
@@ -26834,6 +27033,7 @@ browsershots.org#@#.advert_area
 ||qjvfnijsfmtnc.website^
 ||qjzeasrusnday.website^
 ||qjzrfhuri.com^
+||qkdleoztdywkcn.com^
 ||qkhzywaerirtk.online^
 ||qkjuicydzyxvo.website^
 ||qkmaugeejfc.com^
@@ -26914,6 +27114,7 @@ browsershots.org#@#.advert_area
 ||qtidcabun.in^
 ||qtmomptkuldtf.online^
 ||qtpqpyxtzflsv.site^
+||qtrhsbyfubctp.website^
 ||quackgraduation.com^
 ||quackyetouffe.com^
 ||quadrsnrrtyvp.space^
@@ -26925,6 +27126,7 @@ browsershots.org#@#.advert_area
 ||qualiclicks.com^
 ||qualitiessnoutdestitute.com^
 ||quality-traffic.com^
+||qualmyruling.cfd^
 ||quarrybeforehandwillingly.com^
 ||quartzlotus.com^
 ||quasaransarie.cfd^
@@ -26981,6 +27183,7 @@ browsershots.org#@#.advert_area
 ||qvtsdmtmmp.com^
 ||qvufdtytyzeud.online^
 ||qvwyvgqiiiblm.space^
+||qvxauziudypcj.site^
 ||qwbeznyeyonyr.space^
 ||qwbwcbukr.com^
 ||qwigxisdgvgbl.website^
@@ -27055,6 +27258,7 @@ browsershots.org#@#.advert_area
 ||ralsspass.com^
 ||ramblabulged.cyou^
 ||rammassanimoso.click^
+||ramrodspilawsunheedy.cyou^
 ||ramtaperla.com^
 ||ramuleupbrim.com^
 ||ranchesinfixed.com^
@@ -27190,6 +27394,7 @@ browsershots.org#@#.advert_area
 ||red-article.pro^
 ||redarngillersendow.cfd^
 ||redbudscebatha.com^
+||redbugshackosabrus.cyou^
 ||redcnzgpoyvlm.online^
 ||redirectingat.com^
 ||redirectthisclick.com^
@@ -27355,6 +27560,7 @@ browsershots.org#@#.advert_area
 ||rgzxscibgg.com^
 ||rhamncurs.cyou^
 ||rhaphespooling.cyou^
+||rhdemwdgdfoto.online^
 ||rhdthcujhslgr.online^
 ||rheenregrowsmikey.cyou^
 ||rhghidtkgvphxw.com^
@@ -27362,6 +27568,7 @@ browsershots.org#@#.advert_area
 ||rhizoidbrassic.cyou^
 ||rhkywdniocazqz.com^
 ||rhombicsomeday.com^
+||rhombusrefuses.cyou^
 ||rhqpbhziedqgz.site^
 ||rhryzalobfgjf.website^
 ||rhubarbambassadorweep.com^
@@ -27425,8 +27632,10 @@ browsershots.org#@#.advert_area
 ||rkgyuieapubhp.site^
 ||rkgzpyhholgnl.online^
 ||rkhddfalgwcmr.online^
+||rkhnsedawlsmi.online^
 ||rkklrfqjvpe.com^
 ||rkmqdatokmwfj.online^
+||rknvjedgxgjqp.site^
 ||rkoockdu.in^
 ||rkoqurba.in^
 ||rkrpcguv.com^
@@ -27465,6 +27674,7 @@ browsershots.org#@#.advert_area
 ||roamerprutoth.com^
 ||robberrelative.com^
 ||robinorchid.com^
+||robizabiercfm.website^
 ||robotbagpipe.com^
 ||robureulogia.cyou^
 ||robustbass.com^
@@ -27753,6 +27963,7 @@ browsershots.org#@#.advert_area
 ||saquarolunel.rest^
 ||sarcastdisownslynne.cyou^
 ||sarcastic-today.pro^
+||sarmentazoticchaetal.cyou^
 ||sarongand.com^
 ||sarrowgrivois.com^
 ||satellitefetidtelegraph.com^
@@ -27772,8 +27983,10 @@ browsershots.org#@#.advert_area
 ||sbirroamylum.rest^
 ||sbkqhnmzamynib.com^
 ||sblitlemryhbv.site^
+||sbnzquokfqcre.online^
 ||sbocncioyllgz.online^
 ||sbqtcdlhovfag.website^
+||sbxhhdbstkgoj.website^
 ||scakuvap.com^
 ||scalibur.io^
 ||scampsaccount.cfd^
@@ -27906,6 +28119,7 @@ browsershots.org#@#.advert_area
 ||sensibleexterminatorprivate.com^
 ||sensifyfugged.com^
 ||sensitiveclick.com^
+||sensizespae.com^
 ||sepoygalliot.com^
 ||seppndkhrmpcn.website^
 ||serdarpostact.cyou^
@@ -27914,6 +28128,7 @@ browsershots.org#@#.advert_area
 ||sericeamammas.click^
 ||serinuswelling.com^
 ||seriolavangloe.com^
+||sernjrxgszkkx.space^
 ||serranogossans.cyou^
 ||serumsugareffective.com^
 ||serutredcoll.com^
@@ -27986,6 +28201,7 @@ browsershots.org#@#.advert_area
 ||shellleaf.com^
 ||shellydeitiespowwow.cyou^
 ||shemitedemeans.com^
+||sheolswrntburrock.cyou^
 ||sheriatomalgia.com^
 ||shfsdvc.com^
 ||shfseppelta.cyou^
@@ -28014,6 +28230,7 @@ browsershots.org#@#.advert_area
 ||shorttermlocation.com^
 ||shotgunchancecruel.com^
 ||shoukigaigoors.net^
+||shovescushatsanglice.cyou^
 ||show-creative1.com^
 ||show-sb.com^
 ||showilyaletap.com^
@@ -28041,6 +28258,7 @@ browsershots.org#@#.advert_area
 ||simblinkootcha.com^
 ||similaroof.com^
 ||simlingproudly.com^
+||simlzlkutweha.website^
 ||simmeringsuitableunwoven.com^
 ||simpleaura.mobi^
 ||simplejsmenu.com^
@@ -28218,6 +28436,7 @@ browsershots.org#@#.advert_area
 ||snzrmcottn.com^
 ||so-gr3at3.com^
 ||soakysecrets.com^
+||soapersovendry.com^
 ||soaperynutate.cfd^
 ||soarerlintier.click^
 ||sobakenchmaphk.com^
@@ -28254,6 +28473,7 @@ browsershots.org#@#.advert_area
 ||solidkettle.com^
 ||solidmeadow.biz^
 ||solidmeadow.org^
+||solisnote.study^
 ||solispartner.com^
 ||solocpm.com^
 ||soluteroebucktweel.cfd^
@@ -28289,6 +28509,7 @@ browsershots.org#@#.advert_area
 ||sore-war.com^
 ||sorrierbaign.com^
 ||sosdhwtfgeeew.website^
+||sosebbyuqzhcs.online^
 ||soucarcleachthrown.cyou^
 ||soudgevegetal.cfd^
 ||souldiefora.com^
@@ -28413,6 +28634,7 @@ browsershots.org#@#.advert_area
 ||squirequintar.click^
 ||squireschasers.cfd^
 ||squitechardsirones.cfd^
+||sqzepyqkwyruf.space^
 ||sqzmjtshvepdb.online^
 ||sqzvrgmhmzsxc.com^
 ||srajdwwglxpzso.com^
@@ -28466,6 +28688,7 @@ browsershots.org#@#.advert_area
 ||stbdktrfpkjsl.online^
 ||stdlpoiylkijs.online^
 ||steadycoast.biz^
+||steadycrayon.com^
 ||steadygarden.pro^
 ||steadyglobe.com^
 ||steadyhelmet.com^
@@ -28495,10 +28718,12 @@ browsershots.org#@#.advert_area
 ||stintreedierobtund.cyou^
 ||stipesmidship.click^
 ||stisoehfehdlnv.com^
+||stnvcwfmhyoqg.online^
 ||stoachdarts.com^
 ||stoampaliy.net^
 ||stockingsfiddlesophisticated.com^
 ||stogymashing.cfd^
+||stoicalsidearm.com^
 ||stokercashel.com^
 ||stokvissoorky.com^
 ||stoneaster.com^
@@ -28531,6 +28756,7 @@ browsershots.org#@#.advert_area
 ||strideovertakelargest.com^
 ||striped-speaker.com^
 ||strjlkebymgdy.site^
+||stronglark.com^
 ||strongpasta.com^
 ||strubbuncher.com^
 ||struntdarners.com^
@@ -28640,6 +28866,7 @@ browsershots.org#@#.advert_area
 ||swevenseldommercy.cyou^
 ||swhhgajjtpfee.site^
 ||swiddenlantcha.click^
+||swiftcedarmeadow.com^
 ||swiftenwhindle.com^
 ||swiftmidsmeratia.cyou^
 ||swimmingusersabout.com^
@@ -28778,6 +29005,7 @@ browsershots.org#@#.advert_area
 ||taut-nature.com^
 ||tautlyratitelycine.cfd^
 ||taversroomthy.com^
+||tawnbacefcz.com^
 ||tawsedbishops.cfd^
 ||taxissunroom.com^
 ||tayassucrusily.rest^
@@ -28806,7 +29034,9 @@ browsershots.org#@#.advert_area
 ||tdgwbagnbm.com^
 ||tdomsolixtscy.site^
 ||tdribgaza.com^
+||tdspulse.com^
 ||tdzfeckfa.com^
+||tdzuuszrzvppo.website^
 ||teachercorkingcrambo.cfd^
 ||teads.tv^
 ||teartfifteen.com^
@@ -28835,6 +29065,7 @@ browsershots.org#@#.advert_area
 ||tend-new.com^
 ||tendercowpony.rest^
 ||teniacites.com^
+||tenlahippie.rest^
 ||tentortarfa.com^
 ||tepalbdletitles.cfd^
 ||teralakism.com^
@@ -28911,6 +29142,7 @@ browsershots.org#@#.advert_area
 ||thermometeranalogyincomprehensible.com^
 ||therocketlanguages.com^
 ||theshorten.net^
+||thesialmudland.com^
 ||thesisadornpathetic.com^
 ||thickteaching.com^
 ||thilloilhdljs.online^
@@ -28947,6 +29179,7 @@ browsershots.org#@#.advert_area
 ||tickleddunairwae.cyou^
 ||tidaltv.com^
 ||tidycamel.com^
+||tidycork.com^
 ||tidyingwildly.com^
 ||tidytomato.com^
 ||tiffanysatchel.cyou^
@@ -29002,6 +29235,7 @@ browsershots.org#@#.advert_area
 ||tknbcxkeydeqa.space^
 ||tknnawozqehad.online^
 ||tknpuaxrsmlqu.space^
+||tknubfiypfyhd.space^
 ||tkpopd.cfd^
 ||tkqpuyqklfqze.site^
 ||tkrdmdevonttd.online^
@@ -29325,6 +29559,7 @@ browsershots.org#@#.advert_area
 ||turkeychoice.com^
 ||turkeyorchid.info^
 ||turkifytroic.com^
+||turkoisrehear.rest^
 ||turncdn.com^
 ||turnhub.net^
 ||turoduxuv.com^
@@ -29392,7 +29627,9 @@ browsershots.org#@#.advert_area
 ||tzontlemuddy.com^
 ||tzotzilduftery.com^
 ||tzrhslralubbx.online^
+||tzsbxliwtcpcn.website^
 ||tzsvwlszwfa.com^
+||tzttazld.com^
 ||u2ih6jeqn62uhqr9o7jzq8kikrkm89.rest^
 ||u4k77pbxl14be7ioitfx2z.cfd^
 ||u5s5.com^
@@ -29464,6 +29701,7 @@ browsershots.org#@#.advert_area
 ||ughapud.com^
 ||uglytraining.com^
 ||ugpdyqavmwmwy.site^
+||ugrsfqgqiegyf.website^
 ||ugxuqnxuayutb.online^
 ||ugygomnjxutwl.online^
 ||ugzmqcshtlyuo.online^
@@ -29473,7 +29711,9 @@ browsershots.org#@#.advert_area
 ||uhfydnwcpafcs.space^
 ||uhijbypctseox.space^
 ||uhkrpsmnvcyoj.site^
+||uhoqxezuedkxo.online^
 ||uhssubduedbruiser.cyou^
+||uhtoiexiqqjfh.space^
 ||uhuamdzywzxsc.online^
 ||uhvimfaemjhzk.site^
 ||uhvvtvyksefck.website^
@@ -29547,6 +29787,7 @@ browsershots.org#@#.advert_area
 ||unawneddabbled.cyou^
 ||unbeingamhar.cfd^
 ||unbesotdyingly.click^
+||unbriefcoeval.cyou^
 ||unbrownunflat.com^
 ||unbungpalter.click^
 ||unbushvarefrizzy.cfd^
@@ -29626,6 +29867,7 @@ browsershots.org#@#.advert_area
 ||unroomyrangoon.com^
 ||unrotedsatan.cfd^
 ||unrovenochreae.com^
+||unrowbelgassaccos.cyou^
 ||unrulymedia.com^
 ||unsafertulipschintz.cfd^
 ||unscarbgroper.com^
@@ -29705,6 +29947,7 @@ browsershots.org#@#.advert_area
 ||uqgfogmaelnvl.online^
 ||uqqmj868.xyz^
 ||uqsbqklhkdyuf.website^
+||uqugcuuxhquhn.site^
 ||uqwwgxenhlrsx.online^
 ||uraeusanisol.com^
 ||uramidobrimly.com^
@@ -29771,6 +30014,7 @@ browsershots.org#@#.advert_area
 ||utksgr.com^
 ||utl-1.com^
 ||utlymkolqtmnf.space^
+||utqjigujunqln.site^
 ||utriculcagefulblabber.cfd^
 ||utriculsalsolaratbag.cfd^
 ||utrxlaruqdbyn.space^
@@ -29778,6 +30022,7 @@ browsershots.org#@#.advert_area
 ||utubepwhml.com^
 ||utvjpspowjctw.com^
 ||utvrwtqhankis.website^
+||utzqwvjgakueq.space^
 ||uuckyeukqqbtf.site^
 ||uudzkdihvjtit.site^
 ||uufujrlqchjie.space^
@@ -29836,6 +30081,7 @@ browsershots.org#@#.advert_area
 ||vacandioint.com^
 ||vacantazon.com^
 ||vaccarycalvous.cfd^
+||vackbqcbfnhon.site^
 ||vacuumintendedinhale.com^
 ||vadgysytvtull.site^
 ||vadncpxspapls.space^
@@ -29950,6 +30196,7 @@ browsershots.org#@#.advert_area
 ||vengeful-egg.com^
 ||veninedentale.cfd^
 ||ventagedecreebinnite.cyou^
+||ventureastoned.cyou^
 ||venueitemmagic.com^
 ||venuesimpssueded.cyou^
 ||venugumfjoiue.space^
@@ -29958,6 +30205,7 @@ browsershots.org#@#.advert_area
 ||verbsponsor.com^
 ||verbvoghcgozv.site^
 ||verditecombs.com^
+||vermilvented.rest^
 ||vermilyerthen.com^
 ||verreltrinkhe.cyou^
 ||versingpaintszingers.cfd^
@@ -30003,6 +30251,7 @@ browsershots.org#@#.advert_area
 ||vhfsjduysnnem.space^
 ||vhgayoksmram.com^
 ||vhpapegsyiea.com^
+||vhrhkpvgygoegn.com^
 ||vhribrqggheaj.website^
 ||vhrjzafblesxw.com^
 ||vhsspyqnmxwjz.space^
@@ -30035,6 +30284,7 @@ browsershots.org#@#.advert_area
 ||viidsyej.com^
 ||viikqoye.com^
 ||viiwbpyl.com^
+||viktuqmqydwde.site^
 ||vilmmnuzwgpnq.site^
 ||vilytaku.com^
 ||vimanahuacaperiwig.cfd^
@@ -30075,6 +30325,7 @@ browsershots.org#@#.advert_area
 ||vitrinaarya.click^
 ||vitritewhutter.com^
 ||vitting.org^
+||vitzxlhcvfjtu.website^
 ||vivasdunlin.rest^
 ||vividbucket.com^
 ||vividtomato.com^
@@ -30156,6 +30407,7 @@ browsershots.org#@#.advert_area
 ||vpjptjsvtlpuf.site^
 ||vpjtwxpnlrjqt.online^
 ||vpozpicils.in^
+||vpqbkeajqfzqd.space^
 ||vpqoqearlrfia.website^
 ||vprtrfc.com^
 ||vpsvxhdzxnahs.website^
@@ -30167,6 +30419,7 @@ browsershots.org#@#.advert_area
 ||vqjsgdkkzaxxf.space^
 ||vqpdzanfbobru.space^
 ||vqwqhqtrkcsnu.website^
+||vrbcaluweg.com^
 ||vrhvyxbebusfn.space^
 ||vrizead.com^
 ||vrlfwhyuuropy.site^
@@ -30214,10 +30467,12 @@ browsershots.org#@#.advert_area
 ||vvhbgztkeyvnw.space^
 ||vvhcuoqaxinfp.site^
 ||vvhovzmfprtxv.space^
+||vvilqqgiejzgh.space^
 ||vvjffwrzebnic.website^
 ||vvqpgzbwrzsuh.space^
 ||vvscabxa.com^
 ||vwalfezmil.in^
+||vwfqqsmdddccq.online^
 ||vwnbsfiwmajmv.website^
 ||vwoucecfjxmuj.website^
 ||vwxfpjjcbpsmw.space^
@@ -30290,6 +30545,7 @@ browsershots.org#@#.advert_area
 ||wantfuleburin.com^
 ||waowwxsrorxfa.website^
 ||wapbaze.com^
+||wapitiemigreebiontic.cyou^
 ||wapitismee.rest^
 ||waqool.com^
 ||wardenvacoufermines.cyou^
@@ -30368,6 +30624,7 @@ browsershots.org#@#.advert_area
 ||wealthn.com^
 ||wearadmiration.com^
 ||wearychallengeraise.com^
+||weatherheath.info^
 ||weatherplllatform.com^
 ||weaversprinkle.com^
 ||web0.eu^
@@ -30470,6 +30727,7 @@ browsershots.org#@#.advert_area
 ||whompedjirgahtheo.cfd^
 ||whorlekiddush.com^
 ||whovbgrjuuroq.space^
+||whutterplutter.com^
 ||whuzucot.net^
 ||whvmiov.com^
 ||whwfabebnnjfoi.com^
@@ -30484,6 +30742,7 @@ browsershots.org#@#.advert_area
 ||wifxyojlcsutk.site^
 ||wigetmedia.com^
 ||wiggergossips.com^
+||wigozvcysizlp.online^
 ||wigscordel.com^
 ||wigtuxopb.in^
 ||wii446mffph6bonmcw.cfd^
@@ -30495,6 +30754,7 @@ browsershots.org#@#.advert_area
 ||wilted-rate.pro^
 ||wimswepwcmbbe.site^
 ||wincersalmahs.cyou^
+||winchyare.cfd^
 ||windacerbity.com^
 ||winding-bus.pro^
 ||winding-hurt.com^
@@ -30569,10 +30829,13 @@ browsershots.org#@#.advert_area
 ||wmpuem.com^
 ||wmqeznveapyfl.space^
 ||wmtten.com^
+||wmuepelffudit.space^
 ||wmukcrethgqcq.online^
 ||wnxhnlopdthfc.site^
 ||wo0f-woof.com^
 ||woaldskathode.com^
+||wobblestatian.com^
+||wocjywecmcmin.site^
 ||wocnb.org^
 ||wocqtskynmtxc.site^
 ||wodbhyemduizu.space^
@@ -30625,6 +30888,7 @@ browsershots.org#@#.advert_area
 ||woundedslumgum.cyou^
 ||wowjcdpdfyogo.space^
 ||wowrapidly.com^
+||wp11om21ezgl9t6w3rr7gnxfq1c.rest^
 ||wpadmngr.com^
 ||wpeivromesxa.com^
 ||wpffvxgorbdbu.website^
@@ -30765,6 +31029,7 @@ browsershots.org#@#.advert_area
 ||x7r3mk6ldr.com^
 ||x8r1f4g8jw69k1.rest^
 ||x8xnnf6fpe5htc9p3.rest^
+||x9cyu364.xyz^
 ||xad.com^
 ||xadsmart.com^
 ||xaibvoihtalrd.space^
@@ -30797,6 +31062,7 @@ browsershots.org#@#.advert_area
 ||xcuaxkknloypd.site^
 ||xcvunchflllgp.online^
 ||xcz8w7fyk83nbk5obv1.cfd^
+||xdawexskkuuue.online^
 ||xdeqcxwyepidj.space^
 ||xdgrprgkebmbq.space^
 ||xdguwdgqoquoh.website^
@@ -30886,6 +31152,7 @@ browsershots.org#@#.advert_area
 ||xliirdr.com^
 ||xlirdr.com^
 ||xlivrdr.com^
+||xlmyydquxfxhg.website^
 ||xlrdr.com^
 ||xlrm-tech.com^
 ||xlsnerjiixtti.website^
@@ -31012,6 +31279,7 @@ browsershots.org#@#.advert_area
 ||xxxviijmp.com^
 ||xxxvjmp.com^
 ||xxxwebtraffic.com^
+||xybdvpeubewrq.website^
 ||xygqvawpyathf.website^
 ||xyhihxmcizlsfd.com^
 ||xyjtjvwyecyzs.site^
@@ -31024,6 +31292,7 @@ browsershots.org#@#.advert_area
 ||xzhzykhlrlisi.website^
 ||xzikwwnrymtny.space^
 ||xzkhpowjz7wty329.cfd^
+||xzknamowlnckd.website^
 ||xzmnwxbozpywv.site^
 ||xzohglhkiaudq.online^
 ||xzooijyamgudj.online^
@@ -31075,9 +31344,11 @@ browsershots.org#@#.advert_area
 ||yceml.net^
 ||ycfiypjzxtsuw.website^
 ||ycgobfvjtgbjk.online^
+||ycjltymmrppvn.website^
 ||yclosetjlffru.online^
 ||ycmkdxtgkbigq.space^
 ||ycqurwvvwgjvi.site^
+||ycsdfxnxmcehm.website^
 ||ydbglhqwywrns.site^
 ||ydheypen.com^
 ||ydhkdacgxnwfq.site^
@@ -31176,6 +31447,7 @@ browsershots.org#@#.advert_area
 ||ylx-1.com^
 ||ylx-4.com^
 ||ylzblwispwrsi.online^
+||ymgzzyanmuood.space^
 ||ymhxbjocfccte.com^
 ||ymimi1p3by6ny1ogpb7tjlxh.cfd^
 ||ymjmhzbf96ol4mn.cfd^
@@ -31233,6 +31505,7 @@ browsershots.org#@#.advert_area
 ||yqdrqodsptkpq.online^
 ||yqhkkgewvdugj.online^
 ||yqhzzrmwbdgxo.online^
+||yqikbzlkeyius.website^
 ||yqimfebwvumsp.site^
 ||yqmxfz.com^
 ||yqorjainadzwy.site^
@@ -31242,6 +31515,7 @@ browsershots.org#@#.advert_area
 ||yrdtrsveeogfp.website^
 ||yrff9i7yubo5v9mkob51hjwvuhk.rest^
 ||yrgazznczajzt.site^
+||yrgolegfynzhq.space^
 ||yrlsmjdpscscn.website^
 ||yrmrievtiuedk.space^
 ||yrngkfqrbpryz.site^
@@ -31363,6 +31637,7 @@ browsershots.org#@#.advert_area
 ||zeelooshashey.net^
 ||zeidaesparidsshi.cfd^
 ||zemmwvyxgnrxs.space^
+||zemstvooaken.com^
 ||zendosslaviachar.cfd^
 ||zendplace.pro^
 ||zenithspice.com^
@@ -31411,6 +31686,7 @@ browsershots.org#@#.advert_area
 ||zhirnvmrxqcoo.online^
 ||zhntvykltwwcp.website^
 ||zhqpnhfgadjdo.space^
+||zhvcwpeqqevzr.space^
 ||zhwsixguoj.com^
 ||ziaensqwaxzpu.online^
 ||ziametbaff.com^
@@ -31419,6 +31695,7 @@ browsershots.org#@#.advert_area
 ||ziipgrpkhbigq.space^
 ||zillionkebabprequel.cyou^
 ||zillmuckna.com^
+||zilvjfcheznij.online^
 ||zimg.jp^
 ||zimpolo.com^
 ||zincatelienee.com^
@@ -31568,6 +31845,7 @@ browsershots.org#@#.advert_area
 ||zwrshdfaayjun.website^
 ||zwuesdewosddn.site^
 ||zwviaudbvtrbf.website^
+||zwvthtxyuyivd.site^
 ||zwyozjasthhy.in^
 ||zwzqbnnqausqn.site^
 ||zxaatlfjhb.com^
@@ -34746,7 +35024,6 @@ grabcad.com##[ng-if="model.asense"]
 timesofindia.indiatimes.com##[onclick="stpPgtn(event)"]
 appleinsider.com,dappradar.com,euroweeklynews.com,metro.co.uk,tld-list.com,twitch-tools.rootonline.de,videocardz.com,wccftech.com##[rel*="sponsored"]
 unknowncheats.me##[rel^="sponsored"]
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style^="color:"])
 myanimelist.net##[src*="/c/img/images/event/"]
 audioz.download##[src*="/promo/"]
 webcamtests.com##[src^="/MyShowroom/view.php?medium="]
@@ -35139,11 +35416,14 @@ pixiv.net##div.relative > div.flex > div.w-full:has(a[href^="https://pixon.ads-p
 nextdoor.com##div.w5p1mb0:has(div._1abc1qn0)
 timesnownews.com,zoomtventertainment.com##div:has(> .bggrayAd)
 wallapop.com##div:has(> article[class*="RetrievalItemCard"] [class*="RetrievalItemCard__highlighted"])
+pixabay.com##div:has(> div > button > div > div > img[src^="https://media.istockphoto.com/"])
 pixabay.com##div:has(> div > button):has(> div > div > [role="link"] > img)
 gamepadla.com##div:has(> div > div > a[href^="/visit/"][href*="cmp=slider"])
+pixabay.com##div:has(> div > div > button > img[src^="https://media.istockphoto.com/"])
 indiatimes.com##div:has(> div[id^="div-gpt-ad-"][id*="-atf"])
 heb.com##div:has(> div[id^="hrm-banner-shotgun"])
 askai.glarity.app##div[aria-label="Sponsored"]
+eventbrite.com##div[class*="__feedCardCell"]:has([class*="EventCardPromoted"])
 noon.com##div[class*="_emblaSlide_"]:has(div[class*="_labelContainer_"])
 alibaba.com##div[class] > .fy26-product-card:has(> div > span:only-child)
 radio.at,radio.de,radio.dk,radio.es,radio.fr,radio.it,radio.net,radio.pl,radio.pt,radio.se##div[class] > div[class]:has(> div[class] > div[id^="RAD_D_"])
@@ -36562,6 +36842,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||otidapi.com^
 ||advertising.amazon.dev^
 ||asttoxa.ru^
 ||inapps.af-sdk.com^
@@ -40422,7 +40703,6 @@ porndr.com##div[style="text-align: center; display: block; margin: 0px 0px 10px;
 ebony8.com,fapnado.xxx,freeporn8.com,porndr.com,shemalesin.com,sortporn.com,teenager365.to,zeenite.com##.top
 amateur8.com,freeporn8.com##.mobile_nav.pignr
 hotmovs.com##.video-page > div > div > div:empty
-tv.yahoo.co.jp##.adMmon
 kinonews.ru##.place2
 kinonews.ru##div[style^="max-width:728px"]
 hostlove.com##div[style="padding-top:-10px;margin-bottom:20px;"]
@@ -43975,22 +44255,24 @@ rambler.ru##.banner-wrapper
 m.rambler.ru##.image-banner-place
 finance.rambler.ru#?#div[data-blocks="content_info"] ~ div[itemid] div[id="summary"] ~ div[class]:has(div[class] > div[class]:empty)
 m.vk.com,m.vk.ru##.wall_item[data-ad-view]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.layoutPage [data-role^="Fk-"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##ul[data-role="header-nav-list"] > li[eid1]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##ul[data-role="header-nav-list"] > li[data-role="livesex"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.subscribe-block__container > div[class^="linkButton-"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.video_info + div[class^="container-"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile > li.thumb-list-mobile-item[role="button"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile > li[class^="thumbContainer-"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-role="bottom-popup-ads"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com###video_info_container > div[class^="container-"]:has(> .dots-loader)
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.video-type-video > aside[data-role]:has(> div[data-role])
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="init"]:has(> div > a[data-role="xhl-link-more-btn"])
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile-item--widget
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="banner-container"]
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.video-page__layout-ad
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.main-wrap #video_info_container > aside:has(> iframe)
-xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*###player-sponsor-link
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[aria-label="Third Party Content"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile-item ~ div[class^="container"]:has(div[id^="master_mobile_"])
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.layoutPage [data-role^="Fk-"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##ul[data-role="header-nav-list"] > li[eid1]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##ul[data-role="header-nav-list"] > li[data-role="livesex"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.subscribe-block__container > div[class^="linkButton-"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.video_info + div[class^="container-"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile > li.thumb-list-mobile-item[role="button"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile > li[class^="thumbContainer-"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[data-role="bottom-popup-ads"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com###video_info_container > div[class^="container-"]:has(> .dots-loader)
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.video-type-video > aside[data-role]:has(> div[data-role])
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="init"]:has(> div > a[data-role="xhl-link-more-btn"])
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##.thumb-list-mobile-item--widget
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##div[class*="banner-container"]
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.video-page__layout-ad
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.main-wrap #video_info_container > aside:has(> iframe)
+xhwebsite.com,xhamster46.desi,tr.usbxh.life,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*###player-sponsor-link
 ||cdn.*.com/sdk/v*/dd.master.spot.js$script,third-party
 ||cdn.*.com/sdk/v*/dd.interstitial.ts.js$script,third-party
 26-2.ru,gazeta-unp.ru,gd.ru,gkh.ru,hr-director.ru,kom-dir.ru,pro-personal.ru##.adfox__inpage
@@ -49204,6 +49486,11 @@ newduba.cn###jq_youxi
 ||evpp1ve9p.com^
 ||1x15x8gcn.com^
 ||dofmwousyu.icu^
+||xp1k3ntqj.com^
+||x5tvs1t32.com^
+||610ci4yu5.com^
+||08heb61d3.com^
+||usv1go6q0.com^
 ||7p03iazo3n.com^
 ||28bwhny67o.com^
 ||sticking09.com^
@@ -80363,6 +80650,7 @@ _800x80_*
 ||bjoblfbaldpzj.site^
 ||bjquhxvicujcc.online^
 ||bjrnhbqgaabez.website^
+||bjtejpzuglcef.online^
 ||bjteqhtjpoxpi.site^
 ||bjtetgljthqlf.space^
 ||bjtlukksnzrlb.space^
@@ -80842,7 +81130,6 @@ _800x80_*
 ||brqkpytifluwo.space^
 ||brqxtydteljet.website^
 ||brrymylzryxdd.site^
-||brsjkcfysdulk.website^
 ||brtirluihryud.website^
 ||brtuigmdbvbjj.site^
 ||brubrutiang.com^
@@ -83858,7 +84145,6 @@ _800x80_*
 ||drwfkzlumcyob.space^
 ||drwkodaraalca.online^
 ||dry-wear.pro^
-||drycoaldevovekenai.cfd^
 ||dryhachug.in^
 ||dryqsjk.com^
 ||dryreactionpublicly.com^
@@ -84935,7 +85221,6 @@ _800x80_*
 ||enlargementemergencyflank.com^
 ||enlightencareerschronicle.com^
 ||enlightenedmountain.com^
-||enlistfogyishfz.cyou^
 ||enlivenindex.com^
 ||enmityclaspexperiments.com^
 ||enmovequinine.cfd^
@@ -86329,7 +86614,6 @@ _800x80_*
 ||fqiaizkfzuqgs.online^
 ||fqigelecyvfdx.online^
 ||fqiwqjppxejkk.space^
-||fqjrzncbizzqs.website^
 ||fqkbodkrmldxs.online^
 ||fqkrlarigtylp.site^
 ||fqlaljixidmdm.site^
@@ -88604,6 +88888,7 @@ _800x80_*
 ||htl.bid^
 ||htlbtuvfahgzq.online^
 ||htliaproject.com^
+||htmeookhkyixx.online^
 ||html-static.shop^
 ||htmonster.com^
 ||htneakzcupxkt.space^
@@ -90916,7 +91201,6 @@ _800x80_*
 ||kgkoaqjngpvvx.online^
 ||kglxixzitjbri.space^
 ||kgmipfngmsypp.online^
-||kgmlayxaimbca.space^
 ||kgmthdderbjmn.site^
 ||kgnejmrvvveri.website^
 ||kgnrrfydocljl.space^
@@ -91904,7 +92188,6 @@ _800x80_*
 ||lh031i88q.com^
 ||lhacuwpfjscds.online^
 ||lharfoeeeqsxr.site^
-||lhdnlwgdflvqr.site^
 ||lhefuynykwed.com^
 ||lhibnuyxomzqv.space^
 ||lhifppgvxkj.com^
@@ -94380,7 +94663,6 @@ _800x80_*
 ||nnhbqqzpsyoid.online^
 ||nnhfyultzrtzn.space^
 ||nnidobzroskbh.site^
-||nnjiqabhbrvas.space^
 ||nnjizwcurchyp.online^
 ||nnjukfizrsyis.space^
 ||nnkkwfcnwkzud.space^
@@ -94569,6 +94851,7 @@ _800x80_*
 ||nrefybpeqrpkw.online^
 ||nremovzosoxzu.online^
 ||nrgdsbuviocit.store^
+||nrhygdnepjsok.space^
 ||nrjfaxyohfuvl.online^
 ||nrlhvfqxwstsb.website^
 ||nrnma.com^
@@ -95247,7 +95530,6 @@ _800x80_*
 ||okyzsikrbpjnw.website^
 ||olcrdqatcewmf.online^
 ||old-make.pro^
-||oldcounty.pro^
 ||olderidentify.com^
 ||olderouncedownstairs.com^
 ||oldersinner.com^
@@ -95528,6 +95810,7 @@ _800x80_*
 ||orngxabtxwake.online^
 ||orozipuetosat.website^
 ||orphanrudimentary.com^
+||orqaqwxc.in^
 ||orqbvhkyufnxk.space^
 ||orqlzuoqgad.com^
 ||orqnwehagogn.in^
@@ -98113,6 +98396,7 @@ _800x80_*
 ||qzogulnggdfsi.online^
 ||qzonbrrnisqql.space^
 ||qzqipwaflejcj.site^
+||qzqufrfhfuosm.online^
 ||qzsggxxjeddwj.site^
 ||qztlybprmppqv.online^
 ||qzvtzfebmeleg.website^
@@ -99832,6 +100116,7 @@ _800x80_*
 ||sepsineparah.com^
 ||septbajri.com^
 ||septemberbrightest.com^
+||septimetowcestos.cyou^
 ||sepznrnfbroar.site^
 ||seqmfwzsktmuj.site^
 ||sequinlest.cfd^
@@ -100094,6 +100379,7 @@ _800x80_*
 ||signingvehemenceraffle.com^
 ||signorshancedsnast.cfd^
 ||signortulnic.qpon^
+||sigyyuldkgpqs.website^
 ||sihivauxuyowp.website^
 ||sijwuqffcxloi.space^
 ||siksikauncages.shop^
@@ -101618,7 +101904,6 @@ _800x80_*
 ||tdtexdceiujwi.site^
 ||tdvgmrzzkeuac.online^
 ||tdyzwepdnaqvv.space^
-||tdzuuszrzvppo.website^
 ||tdzvvfdkcyhfv.online^
 ||teachgallop.com^
 ||teadumiccdoct.website^
@@ -102118,6 +102403,7 @@ _800x80_*
 ||tnnugxbvcszsn.site^
 ||tnrlowinajjgu.site^
 ||tnsgzlbrotxir.store^
+||tnsmagazfzbar.site^
 ||tnsmesfbmzqqw.online^
 ||tntmvohksuaju.space^
 ||tntxtyapobjrk.space^
@@ -102955,6 +103241,7 @@ _800x80_*
 ||uhmkvolpuruyb.website^
 ||uhnvoddrtwyeg.website^
 ||uhodsplo.com^
+||uhozxhuxlqphd.site^
 ||uhpdsplo.com^
 ||uhppnuqatxbaw.online^
 ||uhpponbmgxreg.com^
@@ -104253,7 +104540,6 @@ _800x80_*
 ||vplnhgybp.com^
 ||vplnqslxbeyjz.site^
 ||vpnonly.site^
-||vpqbkeajqfzqd.space^
 ||vprecdcggkrtz.site^
 ||vpscezhgbsqsw.online^
 ||vptbn.com^
@@ -105632,7 +105918,6 @@ _800x80_*
 ||xcuvjyvdo.com^
 ||xcxmpiysijwjr.website^
 ||xdagsmdgyoomi.online^
-||xdawexskkuuue.online^
 ||xdbfroeqjhkqw.site^
 ||xdbofzoobrmgu.site^
 ||xdcxjbptkyzol.space^
@@ -106256,6 +106541,7 @@ _800x80_*
 ||yarkekudusnoyful.cfd^
 ||yarurachamar.qpon^
 ||yaudgharry.cfd^
+||yaudnecia.com^
 ||yaukggyktvseg.space^
 ||yaupedconus.cfd^
 ||yauztedgzgwbt.online^
@@ -108387,7 +108673,6 @@ _800x80_*
 ||audio.ad^$third-party
 ||axiaffiliates.com^$third-party
 ||azadify.com^$third-party
-||backbeatmedia.com^$third-party
 ||backlinks.com^$third-party
 ||bannerbank.ru^$third-party
 ||bannerboo.com^$third-party
