@@ -1,8 +1,9 @@
 ! Title: xndeye adblock list of abp
-! Total Size: 123417
-! Last Modified: 2026-12-18T12:12:52.60535508+08:00
+! Total Size: 123557
+! Last Modified: 2026-12-18T20:05:26.452925276+08:00
 ! Homepage: https://github.com/xndeye/adblock_list
 ! Powered by: https://github.com/fordes123/ad-filters-subscriber
+||ambersequence.com^
 ||bony-teaching.com^
 ||noobstriker.com^
 ||admediacore.com^
@@ -3708,7 +3709,8 @@ fm-arena.com##body > script[id] ~ div:not([class])[id][style^="position: fixed;"
 fm-arena.com##body > script[id] ~ div:not([class])[id][style="display: block;"]
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
-/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.[a-z]+\.[a-z]+\/.+\.js/$script,domain=filecatchers.com,~third-party
+/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.js/$script,domain=fcportables.com|filecatchers.com,~third-party
+@@||fcportables.com^$generichide
 @@||filecatchers.com^$generichide
 dzapk.com#@#.ad-unit:not(.textads)
 dzapk.com#@#.google-ads
@@ -6874,6 +6876,7 @@ inverse.com#@#.adWrapper
 /ybar/mail.yahoo.com/*adshield*$domain=mail.yahoo.com
 ||page-kit.io^$domain=bloxd.io|minecraftskins.com
 ||content-loader.com^$domain=euronews.com
+||tonaletalk.com/js/california/dist/adShieldEdgeCacheABExp.ts.*.js
 ||html-load.com^$script,domain=1000rr.net|10thcivicforum.com|1130cc.com|123easy4me.com|124spider.org|125ccsportsbikes.com|1911addicts.com|1911forum.com|1911talk.com|1919a4.com|2-seriesforum.com|2008ownersclub.co.uk|200forums.com|208ownersclub.co.uk|240sxforums.com|250r.net|2coolfishing.com|300cforums.com|300cforumz.com|350z-tech.com|355nation.net|360tuna.com|3800pro.com|3dprinterful.com|3dshoots.com|3si.org|4-seriesforums.com|460ford.com|4activetalk.com|4btswaps.com|4c-forums.com|4runner-forums.com|4thgentacoma.com|4xeforums.com|500xownersclub.co.uk|502streetscene.net|5thramforum.com|5thrangerforum.com|600rr.net|68forums.com|6mt.net|6thgenram.com|700rifle.com|718forum.com|790dukeforum.com|7thgenhonda.com|7thmustang.com|899panigale.org|8thcivic.com|959panigale.net|992forum.com|9thgencivic.com|a1-forum.co.uk|a5oc.com|abarthforum.co.uk|acadiaforum.net|accordxclub.com|aceforums.net|acemanforum.com|aclassclub.co.uk|acrforum.com|acura-legend.com|acuraworld.com|adamownersclub.co.uk|adxtalk.com|afeelachat.com|africatwinforum.com|airflowforum.com|airsoftsniperforum.com|airsoftsociety.com|akff.net|alfabb.com|alfajuniorforum.com|alfaowner.com|allcoast.com|allcorsa.co.uk|allfordmustangs.com|alliancervforums.com|allpar.com|altimaforums.net|amarokforum.com|amazonastroforum.com|amrapideforum.com|antaraownersclub.com|antiquetractorsforum.com|applecarforum.com|applefitnessforum.com|aquariumforum.com|aquaticplantcentral.com|ar15forums.com|archeryaddix.com|archerytalk.com|arcticchat.com|ariyaforums.com|arizonagunowners.com|arizonahuntingforums.com|arkansashunting.net|armslocker.com|aronaforums.co.uk|arteonforums.com|artistforum.com|ascentforums.com|askandyaboutclothes.com|astonmartinlife.com|astrakforums.co.uk|astraownersnetwork.co.uk|astrosafari.com|at4xowners.com|atecaforums.co.uk|ats-v.org|atv-forum.com|atvdragracers.com|atvtorture.com|audi-forums.com|audif1forum.com|audiforum.us|audiq3forum.com|ausrc.com|aussieexotics.com|austinbassfishing.com|australiaforum.com|authenticforum.com|avengerforumz.com|avsforum.com|azbasszone.com|b15sentra.net|b15u.com|babybmw.net|badgerowners.com|bapetalk.com|basketballforum.com|basset.net|bc4x4.com|bcaquaria.com|bcfishingreports.com|bcsportbikes.com|beaglesunlimited.com|beekeepingforums.com|beesource.com|benelliforum.com|benzforum.com|benzworld.org|bersaforum.com|bersapistolforum.com|bettafish.com|bigblockdart.com|bimmerfest.com|bimmerforums.co.uk|bimmerwerkz.com|blazerevforum.com|blowgunforum.com|blueovalfanatics.com|bluetraxx.com|bmaxownersclub.co.uk|bmw-driver.net|bmwevforum.com|bmwlt.com|booksworthdiscussing.com|bowfishingcountry.com|bowfishingforum.com|boxerforums.com|boxingforum.com|brightdropforum.com|broncoevforum.com|broncosporttalk.com|brutecentral.com|brutusforum.com|buceesfans.com|buelltalk.com|buickevforum.com|bulldogbreeds.com|bullnettlenews.com|burgmanusa.com|byd-forums.com|bzforums.com|c-classforum.com|c10trucks.com|cactusforums.co.uk|cadenzaforum.com|cadillacforums.com|caferacer.net|caliberforums.com|caliberforumz.com|californiaevforum.com|camaros.net|camarozone.com|campercommunity.com|can-amelectric.com|can-amforum.com|can-amtalk.com|canadianmoneyforum.com|canamspyderforums.com|capriforum.com|capturownersclub.co.uk|caraudioclassifieds.org|carnivalforums.com|carolinafishtalk.com|carolinashootersclub.com|casecoltingersoll.com|catfish1.com|catforum.com|cattleforum.com|cayenneforums.com|cbr250.com|cbr250.net|cbr300forum.com|cbr500riders.com|cbrxx.com|ce02forum.com|celicasupra.com|cfmotoforums.com|challengerforumz.com|challengerlife.com|challengertalk.com|chargerforums.com|chargerforumz.com|checkhookboxing.com|cheftalk.com|cherokeesrt8.com|cherokeetalk.com|chevelles.com|chevroletownersclub.co.uk|chevyblazer.org|chevybolt.org|chevymalibuforum.com|cheyennechat.com|chicagolandfishing.com|chicagolandsportbikes.com|chickenforum.com|chiefmotorcycleforum.com|chihuahua-people.com|chinacarforums.com|chrforums.uk|chromebookforum.com|chryslerminivan.net|cichlid-forum.com|cigarforums.net|civic11forum.com|civinfo.com|cl500forum.com|clarityforum.com|classic-jdm.com|cleaningtalk.com|climbingforums.com|club3g.com|club4g.org|club700xx.com|clubarmada.com|clubcrosstrek.com|clubfrontier.org|clubroadster.net|clubrsx.com|clubsearay.com|clubtitan.org|clubtouareg.com|clubtread.com|clubwrx.net|clubxb.com|clubxterra.org|cmaxownersclub.co.uk|cmaxownersclub.com|cobaltss.com|coffeeforums.co.uk|coloradodiesel.org|coloradoevowners.com|coloradofans.com|coloradofisherman.com|coltforum.com|commanderforums.org|commandertalk.com|contractortalk.com|corollacrossforum.com|corral.net|corsa-c.co.uk|corsaeforums.co.uk|cretaforum.com|cricketforum.com|crossbownation.com|crosstourownersclub.com|crownforums.com|cruzetalk.com|crvownersclub.com|crxcommunity.com|crzforum.com|ct200hforum.com|ctsvowners.com|ctx1300forum.com|ctx700forum.com|cumminsforum.com|customdakotas.com|customfighters.com|custommagnums.com|customtacos.com|cx30talk.com|cx3forum.com|cx500forum.com|cx50forums.com|cx5forum.com|cx70forum.com|cx90forum.com|cyberquadforum.com|cybertrucktalk.com|cycleforums.com|cztalk.com|d-series.org|daciaforum.co.uk|dairygoatinfo.com|dakota-durango.com|dakotaforumz.com|danieldefenseforums.com|daytonaowners.com|dbstalk.com|dealsforum.com|deerhuntersclub.com|defendersource.com|defensivecarry.com|dendroboard.com|desertxforum.com|detailingworld.co.uk|dfwstangs.net|diabetesforum.com|diavel-forum.com|diecastcrazy.com|diecastxchange.com|dieself150forum.com|dieselforums.com|dieseljeeps.com|dieselplace.com|dieselramforum.com|digitalcorvettes.com|digitalhome.ca|dippy.org|discosportforums.co.uk|discoverysport.net|diychatroom.com|diyelectriccar.com|diymobileaudio.com|dobermantalk.com|dodge-dart.org|dodge-nitro.com|dodgedartforumz.com|dodgedurango.net|dodgeevforum.com|dodgeintrepid.net|dodgetalk.com|dogfoodchat.com|dogforum.com|dogforums.com|dootalk.com|dpselfhelp.com|driveaccord.net|drywalltalk.com|ds450hq.com|ds4ownersclub.co.uk|dsmtalk.com|ducati.ms|ducati.org|ducatimonster.org|ducatiscramblerforum.com|ducatisupersport939.net|duckhuntingchat.com|duramaxforum.com|durangoforumz.com|e-tronforum.com|e46fanatics.com|easttennesseefishing.com|ebikerforums.com|echelonforum.com|eclipsecrossforums.com|ecoboostmustang.org|ecosportforum.com|ecosportownersclub.co.uk|edsupportforum.com|ehmac.ca|elantraforum.com|elantragtforum.com|elantrasport.com|elantraxd.com|elcaminocentral.com|electriciantalk.com|electricmotorcyclesforum.com|elementownersclub.com|eliminatorforum.com|enclaveforum.net|envisionforum.com|envistaforum.com|epaceforum.com|epaceforums.co.uk|equinoxevforum.com|erayforums.com|escaladeevforum.com|escape-city.com|esportbike.com|esprinterforum.com|etransitforum.com|everestowners.com|everything2stroke.com|evoqueforums.net|evoqueownersclub.co.uk|evotuners.net|evoxforums.com|ex-500.com|ex30owners.com|ex90forum.com|expatforum.com|explorerevforum.com|explorertalk.com|f-typeclub.com|f150ecoboost.net|f150forumz.com|f650.co.uk|f6cforum.com|f800riders.org|familycheftalk.com|fancymicebreeders.com|feoa.net|ferrari-talk.com|ferrari296forum.com|ferrarilife.com|fertilityfriends.co.uk|ffcars.com|fiat500owners.com|fiestafaction.com|fiestast.net|fiestast.org|fiestastoc.com|firearmstalk.com|firebirdnation.com|fireblades.org|fishforums.com|fiskerbuzz.com|fjcforums.com|fjcruiserforums.com|fjrowners.com|floridaconcealedcarry.com|flyfishbc.com|flyfishing.co.uk|flyfishingforum.com|fnforum.net|focaljet.com|focusfanatics.com|focusrs.org|focusrsoc.com|focusst.org|focusstoc.com|fordescape.org|fordexplorer.org|fordforums.com|fordforumsonline.com|fordfusionclub.com|fordgt500.com|fordinsidenews.com|fordmuscleforums.com|fordranger.net|fordstnation.com|fordtough.ca|fordtransitusaforum.com|forteforums.com|forteturbo.org|fpaceforum.com|fpaceforums.co.uk|frugalvillage.com|fullsizebronco.com|furyforums.com|fusionsportforums.com|fz-10forum.com|fz07oc.com|fz09.org|g20.net|g310rforum.com|g5club.net|g6ownersclub.com|g8board.com|g8forum.com|gamefishin.com|gamingfora.com|gardentractortalk.com|gasserhotrods.com|gatorforums.net|gen3insight.com|gencoupe.com|genealogyspeaks.com|genesisevforum.com|genesisforums.com|genesisforums.org|genesisg70forum.com|genesisg80forum.com|geocaching101.com|georgianbaymessageboard.com|georgiapacking.org|germanshepherds.com|ghibliforum.com|giuliaforums.com|gixxer.com|gl1800riders.com|glaowners.com|glaownersclub.co.uk|glcforums.com|glock.pro|glockforum.com|glockforum.net|glocktalk.com|gm-volt.com|gmdietforums.com|gmfullsize.com|gminsidenews.com|gmtruckclub.com|go2gbo.com|goldenretrieverforum.com|goldwingfacts.com|goldwingowners.com|golfforum.com|goosehuntingchat.com|gopitbull.com|goproforums.com|gourbanhiking.com|gr-yaris.co.uk|gr86.org|grandhighlanderforum.com|grcorollaforum.com|greatlakes4x4.com|grecaleforum.com|greentractortalk.com|grizzlycentral.com|grizzlyowners.com|grizzlyriders.com|gromforum.com|gsxr.com|gsxs1000.org|gt350.org|gt86ownersclub.co.uk|gtaaquaria.com|gtoforum.com|gtr.co.uk|gtrlife.com|guitars101.com|guitarscanada.com|gunandgame.com|gunboards.com|gunco.net|gunforums.net|gunhub.com|gunnerforum.com|gvforums.com|halloweenforum.com|handgunforum.net|handgunsandammunition.com|hardcoresledder.com|harley-davidsonforums.com|hauntforum.com|havaneseforum.com|havocxforum.com|haytalk.com|hdlivewireforum.com|hdstreetforums.com|hedgehogcentral.com|hellcat.org|hemitruckclub.com|heresy-online.net|hinoforums.com|hipointfirearmsforums.com|hkpro.com|hobbytalk.com|hockeyforum.com|homesteadingtoday.com|hometheatershack.com|hondaatvforums.net|hondacb1000r.com|hondacivicforum.co.uk|hondaevforum.com|hondaforeman.com|hondagrom.net|hondanxriders.com|hondapioneerforum.com|hondarebel3forum.com|hondarebelforum.com|hondashadow.net|hondatwins.net|hornetowners.com|horseforum.com|hotrodders.com|hrvforum.com|hummerchat.com|huntingpa.com|hvac-talk.com|hvacsite.com|hyundai-forums.com|hyundaicoupeclub.co.uk|hyundaikonaforum.com|hyundaiperformance.com|i-paceforum.com|i4talk.com|i5talk.com|iawaterfowlers.com|ibsgroup.org|ifish.net|ikonforum.com|ilovemycockapoo.com|ilxforums.com|imboc.com|impalaforums.com|impalas.net|impalassforum.com|impreza5.com|impreza6.com|indianasportsman.com|indianmotorcycles.net|infinitifx.org|infinitijxforum.com|infinitiq30.org|infinitiq50.org|infinitiq60.org|infinitiqx30.org|infinitiqx50.org|infinitiqx60.org|infinitiqx80.org|insightcentral.net|insterevforum.com|integratalk.com|ioniqforum.com|ipaceforums.co.uk|iphoneographytalk.com|iq-forums.com|iwsti.com|ix3talk.com|ixforums.com|jaginfo.org|jaguarforum.com|jaguarxeforum.com|jdfanatics.com|jeepcherokeeclub.com|jeepcommander.com|jeepevforum.com|jeepforum.com|jeepgarage.org|jeeppatriot.com|jeeprenegadeforum.com|jeeptrackhawk.org|jemsite.com|jettajunkie.com|jkowners.com|jockeyjournal.com|jpaceforum.com|jukeforums.co.uk|jukeforums.com|jukeownersclub.co.uk|justlabradors.com|k-bikes.com|k1600forum.com|k20a.org|k3forum.com|k4owners.com|k5owners.com|k900forum.com|kahrforum.com|kandiforums.com|kanyetothe.com|kawasakimotorcycle.org|kawasakininja1000.com|kawasakininja300.com|kawasakiversys.com|kawasakiworld.com|kawasakiz650.com|kawieriders.com|kawiforums.com|kboards.com|keltecforum.com|ketolifetalk.com|kfx450central.com|kfx450hq.com|kia-forums.com|kiaevforums.com|kianiroforum.com|kiaownersclub.co.uk|kiasoulforums.com|kiastonicforum.org|kiatellurideforums.com|kiatuskerforum.com|kickrunners.com|kimbertalk.com|klrforum.com|knittingparadise.com|kodiakowners.com|kodiaqforums.co.uk|krxforum.com|ktm1090forum.net|ktmatvhq.com|ktmduke390forum.com|ktmforum.co.uk|ktmforums.com|kugaownersclub.co.uk|labradoodle-dogs.net|labradorforums.co.uk|lakesimcoemessageboard.com|lakestclair.net|lamborghini-talk.com|lancerregister.com|landroverevforum.com|landroversonly.com|lawnsite.com|layitlow.com|leapmotorforum.com|legacygt.org|lexusevforum.com|lexusfforum.com|lexusnxforum.com|lexusrcowners.com|lexusrxowners.com|librarium-online.com|lightningowners.com|lightningrodder.com|lincolnevforum.com|longislandfirearms.com|lotustalk.com|low-riders.com|ls1gto.com|ls1lt1.com|ltr450hq.com|lucid-forum.com|lugerforums.com|lumberjocks.com|luxury4play.com|lxforums.com|lynkcoforum.com|m1000xrforum.com|m109riders.com|m14forum.com|m5board.com|macanforum.com|macheclub.com|magnetoforum.com|magnumforumz.com|mainehuntingforums.com|majestyusa.com|manitobafishingforum.com|manitobahuntingforum.com|manutdtalk.com|marlinforum.com|marlinowners.com|marutisuzukiforum.com|maseratilevanteforum.com|maseratilife.com|masscops.com|maverickchat.com|maverickforums.net|mavericklightning.org|mazda2revolution.com|mazda3forums.com|mazda3revolution.com|mazda6club.com|mazdaworld.org|mbeqclub.com|mclarenlife.com|mdxers.org|medstudentz.com|meganesport.net|menstennisforums.com|mercedescla.org|mercedesclaforum.com|mercedesgleforum.com|mercurycougar.net|metalguitarist.org|metrisforum.com|mg-rover.org|mgzrownersclub.co.uk|michigan-sportsman.com|michiganreefers.com|microskiff.com|midwest-horse.com|migweb.co.uk|millwrighttalk.com|mini2.com|minievforum.com|minif56.com|minif66.com|minitorque.com|missouriwhitetails.com|mitsubishi-forums.com|mkcforum.com|mkzforum.com|mmaforum.com|moddedmustangs.com|moddedraptor.com|model2.org|modelrailforum.com|modeltrainforum.com|moderncamaro.com|modularfords.com|mokkaownersclub.co.uk|mondeostoc.com|morels.com|mothering.com|motorcycleforum.com|motorcycleforums.net|motorcycletherapy.net|motorgeek.com|motorhomefacts.com|motorsportsracingtalk.com|mountainbuzz.com|mp-pistol.com|mr2oc.com|msgo.com|mtbr.com|mudinmyblood.net|mullenowners.com|muscularmustangs.com|mustangecoboost.net|mustangevolution.com|mvagusta.net|mx30forum.com|mx5life.com|mx5nutz.com|mx6.com|my.is|myaudiq5.com|mybikeforums.com|myfastgti.com|myjeepcompass.com|mylargescale.com|mylawnmowerforum.com|mymbonline.com|mytiguan.com|mytractorforum.com|mytreg.com|myturbodiesel.com|nagca.com|nationalgunforum.com|ncangler.com|ncgunowners.com|neowners.com|newbeetle.org|newbrunswickfishing.com|newbrunswickhunting.com|newcelica.org|newcougar.org|newf150forum.com|newjerseyhunter.com|newninja.com|newnissanz.com|newscionxb.com|newtahoeyukon.com|newtiburon.com|ngemu.com|ninetowners.com|ninja400riders.com|ninjah2.org|niocarclub.com|nissan-navara.net|nissanclub.com|nissancubelife.com|nissanforums.com|nissankicksforum.com|nissanmurano.org|nissanversaforums.com|nitroforumz.com|nodakoutdoors.com|nordenforums.com|noreast.com|noteownersclub.co.uk|novas.net|novascotiafishing.com|novascotiahunting.com|nv200forum.com|nybass.com|nyfirearms.com|observedtrials.net|oceanforums.com|odyclub.com|ohiogamefishing.com|ohiosportsman.com|ohiowaterfowlerforum.com|oklahomahunter.net|onefora.com|onesixthwarriors.com|opelgt.com|optimaforums.com|optiqforum.com|ourbeagleworld.com|outbackers.com|outlanderforums.com|overclock.net|pacificaforums.com|paintballforum.com|painttalk.com|palisadeforum.com|panameraforum.com|panamericaforums.com|panigalev4club.com|paracordforum.com|passatworld.com|passportforums.com|pathfindertalk.com|patrol4x4.com|pavementsucks.com|paviseforum.com|paw-talk.net|pearforum.com|pelotonforum.com|pensacolafishingforum.com|perfectmancave.com|perfectunion.com|performanceboats.com|personalitycafe.com|petforums.co.uk|peugeot108forum.co.uk|peugeotforums.com|pickleballertalk.com|pierandsurf.com|pigeons.biz|pigforum.com|piloteers.org|pioneerforums.com|piranha-fury.com|pirate4x4.com|pistolsmith.com|pistolworld.com|planet-9.com|planet4x4.net|planetisuzoo.com|planetminis.com|plantedtank.net|plowsite.com|plumbingzone.com|pnwriders.com|pocketbikeplanet.com|polarisatvforums.com|polarisgeneralforum.com|polarisriders.com|polestar-forum.com|politicaltownhall.com|poodleforum.com|porscheevforum.com|powerequipmentforum.com|powerstroke.org|powerstrokenation.com|prcforum.com|predatortalk.com|preludeonline.com|preludepower.com|preparedsociety.com|prepperforums.net|preservationtalk.com|prius5.com|priusforum.com|priusonline.com|prologuedrivers.com|promasterforum.com|prophecyowners.com|prowlerforums.net|prowlertalk.net|psychobike.com|pursuitforum.com|pwcforum.com|q2forums.co.uk|q3ownersclub.co.uk|qyiforum.com|r1-forum.com|r1200gs.info|r1200rforum.com|r125forum.com|r1300gsforum.com|r2forums.com|r3-forums.com|r32oc.com|r6-forum.com|r6messagenet.com|r7forums.com|r8talk.com|r9riders.com|rabbitdogs.net|rallyforums.com|ram1500diesel.com|ramchargercentral.com|ramevforum.com|ramforumz.com|ramrebel.org|ramrebelforum.com|rangerforums.net|rangerovers.net|rangerraptorowners.com|raptorforum.com|raptorforumz.com|ratforum.com|rav4world.com|rc350forum.com|rc51forums.com|recon-forum.com|redlineforums.com|redlineutvforums.net|regalforums.com|renaultforums.co.uk|renegadeforum.com|reptileforums.co.uk|retrievertraining.net|rhinoforums.net|rhinotalk.net|riderforums.com|ridgeforum.com|ridgelineownersclub.com|rimfirecentral.com|rinconriders.com|rivianownersforum.com|rlxforum.com|roadbikereview.com|roadglide.org|roadstarraider.com|roadtripliving.com|robloxforum.com|rodsnsods.co.uk|roguesportforum.com|rollsroyceforums.com|roofingtalk.com|rootzwiki.com|rottweilersonline.com|routerforums.com|royalenfieldforum.com|rs25.com|rswarrior.com|rubiconownersforum.com|rugerforum.net|rugerpistolforums.com|rugertalk.com|runeriders.com|runnersforum.co.uk|rzforums.com|rzrforums.net|s1000rrforum.com|s10forum.com|saabcentral.com|saablink.net|saabscene.com|sailnet.com|salmonfishingforum.com|santacruzforums.com|santafeforums.com|sarforums.com|saturnoutlookforum.net|savanaforum.com|saxontheweb.net|sb9t.com|scioniaforum.com|scionimforum.com|scirocconet.co.uk|scoutmotorsforum.com|scr950forum.com|scramblerforum.com|seadoospark.org|seat-forum.co.uk|seatroutforum.com|segwayforums.com|seltosforum.com|serial1forum.com|shercoforums.com|shipsnostalgia.com|shootersforum.com|shootingworld.com|shotgunforums.com|shotgunworld.com|sidexsideworld.com|siennachat.com|sierraevforum.com|sigarms556.com|sigtalk.com|silveradocheyenne.org|silveradoevforum.com|silveradosierra.com|skincaretalk.com|skylineowners.com|skyroadster.com|skyscrapercity.com|slatedroid.com|slateownersforum.com|slingshotforum.com|slingshotforums.com|slkworld.com|slotforum.com|smartcarofamerica.com|smartevforum.com|smithandwessonforums.com|smokinvette.com|snackfora.com|sniperforums.com|snowblowerforum.com|snowboardingforum.com|snowmobilefanatics.com|snowmobileforum.com|snowmobileworld.com|snowplowforums.com|socialanxietysupport.com|solanforum.com|solsticeforum.com|solterraforum.com|sonataforums.com|sonymobilityforum.com|sparktalk.com|speakev.com|specialstage.com|speedwake.com|speedzilla.com|speypages.com|spoiledmaltese.com|sportbikes.net|sportbikeworld.com|springfieldforum.com|spyderchat.com|spydertalk.com|sr20forum.com|srt10forum.com|srt4mation.com|srtforums.com|ssforums.com|ssrfanatic.com|starbikeforums.com|starlinktalk.com|stdrivers.co.uk|stelvioforum.com|stevesnovasite.com|steyrclub.com|stingerforums.com|stingrayforums.com|stormtrakforum.com|stratolinerdeluxe.com|streetfighterv2forum.com|stripers247.com|stromerforum.com|stromtrooper.com|subarubrzforum.com|subaruforester.org|subaruoutback.org|subaruxvforum.com|superhonda.com|supermotojunkie.com|supra6.com|supraforums.com|survivalistboards.com|suzuki-forums.com|suzuki-forums.net|suzukiatvforums.com|suzukicentral.com|sv-portal.com|svrider.com|swedespeed.com|t-goforum.com|t-shirtforums.com|taikoboards.com|talkaboutmarriage.com|talkbudgies.com|talkclassical.com|talkcockatiels.com|talkesg.com|talkford.com|talkparrotlets.com|talkparrots.com|talonsxsforum.com|taosforums.com|tarokforum.com|tarracoforums.co.uk|taurusarmed.net|taurusclub.com|taycanevforum.com|tbssowners.com|tccoa.com|tcrossforums.co.uk|team-integra.net|techguy.org|techsupportforum.com|telo-forum.com|tennisforum.com|tennspeed.net|terrainforum.com|terrainforum.net|teryxforums.net|teryxhq.com|teslabottalk.com|teslaownersonline.com|texas4x4.org|theakforum.net|thebassbarn.com|thebassholes.com|theboxotruth.com|thecombineforum.com|thedieselgarage.com|thedieselstop.com|thefirearmsforum.com|theflyfishingforum.com|thegoatspot.net|thektog.org|thelawnforum.com|thelupussite.com|thelureforum.com|themgzr.co.uk|thenewx.org|theprofilebrotherhood.com|thereeftank.com|theslingshotforum.com|thespeedtriple.com|thevog.net|thewatchforum.co.uk|thewatchsite.com|theworldofarchitecture.com|thyroidboards.com|tidalfish.com|tiguanevforum.com|tiguanforums.co.uk|titantalk.com|titanxdforum.com|tivocommunity.com|tjcruiserforums.com|tlxforums.com|tlzone.net|tnhuntingclub.com|tonaletalk.com|topolinoforum.com|toyotacelicas.com|toyotachrforum.com|toyotaevforum.com|toyotanation.com|tractorforum.com|tradtalk.com|trailblazertalk.com|trailhunterforums.com|trailsportforum.com|trailvoy.com|transalpowners.com|trapshooters.com|traverseforum.com|traxforum.com|treadmillforum.com|trifive.com|triumph400forum.com|triumph675.net|triumphbobberforum.com|triumphrat.net|trocforums.co.uk|tropicalfishforums.co.uk|tropicalfishkeeping.com|truestreetcars.com|trx250r.net|trx450r.org|trxforums.com|tsxclub.com|ttforum.co.uk|ttora.com|tucson-forum.com|tundra3.com|tundraevforum.com|tundrasolutions.com|tundratalk.net|turbobuicks.com|turbododge.com|tw200forum.com|twospoke.com|twowheelforum.com|txowners.com|uberpeople.net|uk-audis.net|uk-mkivs.net|uk-muscle.co.uk|ukcorsa-d.com|ultimateaircooled.com|upownersclub.co.uk|usmle-forums.com|utahconcealedcarry.com|utahwildlife.net|v-twinforum.com|v6performance.net|v6z24.com|v8bikeriders.com|vagdrivers.net|vantasforum.com|varminthunters.com|vauxhallownersnetwork.co.uk|veggieboards.com|veggiegardener.com|velarforums.co.uk|veloster.org|velostern.com|velosterturbo.org|venuedrivers.com|victoryforums.com|videoeditingtalk.com|vikingforum.net|vikingforum.org|vinfasttalk.com|vintage-mustang.com|viperalley.com|vizslaforums.com|vn750.com|volconforum.com|volkswagenforum.co.uk|volkswagenownersclub.com|volkszone.com|volusiariders.com|volvo-forums.com|volvoevforum.com|volvoforum.com|volvov40club.com|vtcafe.com|vtxcafe.com|vtxoa.com|vulcanforums.com|vwatlasforum.com|vweosclub.com|vwforum.com|vwidtalk.com|vwscout.org|vwt4forum.co.uk|vwvortex.com|wagoneerfans.com|walkingstickforum.com|waltherforums.com|washingtonflyfishing.com|watchfreeks.com|watchtalkforums.info|watchuseek.com|weldingweb.com|wethearmed.com|wfmachines.com|wildcatforums.net|windycityfishing.com|wolverineforums.com|woodworkingtalk.com|workingdogforum.com|workingfromhomeforum.com|worldseafishing.com|wranglerboard.com|wranglerforum.com|wranglerjlforum.com|wrestlingforum.com|wristtwisters.com|wrxforums.com|wrxtuners.com|x-trail-uk.co.uk|x7forum.com|xc100forum.com|xc40forum.com|xclassforums.com|xcrforum.com|xdforum.com|xdtalk.com|xeforums.co.uk|xfforum.co.uk|xlrforum.com|xmowners.com|xpeditionforum.com|xpengevforum.com|xpowerforums.com|xr1200ownersgroup.com|xr150lforum.com|xrv.org.uk|xsr700forums.com|xtratime.org|yamaha-forum.net|yamahaforum.com|yamahastarbolt.com|yamahastarstryker.com|yariscrossclub.com|yetiownersclub.co.uk|yfzcentral.com|yorkshire-divers.com|yourcobalt.com|yourpatientvoice.com|yoursciontc.com|yxztalk.com|z06vette.com|z1000forum.com|z125owners.com|zafiraowners.co.uk|zcar.com|zdxowners.com|zeekrchat.com|zeromotorcycleforum.com|zotyezone.com|zrvforum.com|zx-10r.net|zx25rforum.com|zx4rforum.com|zx6r.com|zxforums.com
 ||html-load.com^$script,xmlhttprequest,domain=3addedminutes.com|anguscountyworld.co.uk|antrimguardian.co.uk|ballycastlechronicle.co.uk|ballymenaguardian.co.uk|ballymenanow.co.uk|ballymoneychronicle.co.uk|banburyguardian.co.uk|bedfordtoday.co.uk|biggleswadetoday.co.uk|birminghamworld.uk|blackpoolgazette.co.uk|bristolworld.com|bucksherald.co.uk|burnleyexpress.net|buxtonadvertiser.co.uk|carlowlive.ie|chad.co.uk|clarelive.ie|colerainechronicle.co.uk|colerainenow.co.uk|corklive.ie|daventryexpress.co.uk|derbyshiretimes.co.uk|derbyworld.co.uk|derryjournal.com|derrynow.com|dewsburyreporter.co.uk|doncasterfreepress.co.uk|donegallive.ie|dundalkdemocrat.ie|edinburghnews.scotsman.com|eirebheo.ie|exetertoday.co.uk|expressandstar.com|falkirkherald.co.uk|farminglife.com|fifetoday.co.uk|glasgowworld.com|halifaxcourier.co.uk|harboroughmail.co.uk|harrogateadvertiser.co.uk|hartlepoolmail.co.uk|hemeltoday.co.uk|hucknalldispatch.co.uk|inishlive.ie|ireland-live.ie|kildarenow.com|kilkennypeople.ie|lancasterguardian.co.uk|leightonbuzzardonline.co.uk|leinsterexpress.ie|leinsterleader.ie|leitrimobserver.ie|lep.co.uk|letterkennylive.ie|limerickleader.ie|lincolnshireworld.com|liverpoolworld.uk|londonworld.com|longfordleader.ie|lurgannow.co.uk|lutontoday.co.uk|manchesterworld.uk|mayonews.ie|meltontimes.co.uk|miltonkeynes.co.uk|nationalworld.com|nenaghlive.ie|newcastleworld.com|newrydemocrat.com|newryreporter.com|newsletter.co.uk|northamptonchron.co.uk|northantstelegraph.co.uk|northdevongazette.co.uk|northernconstitution.co.uk|northernirelandworld.com|northumberlandgazette.co.uk|nottinghamworld.com|offalyexpress.ie|osuskinner.com|outlooknews.co.uk|peterboroughtoday.co.uk|portsmouth.co.uk|punchestownlive.ie|rotherhamadvertiser.co.uk|scotsman.com|seriousaboutrl.com|shieldsgazette.com|shropshirestar.com|stornowaygazette.co.uk|strabaneweekly.co.uk|sunderlandecho.com|surreyworld.co.uk|sussexexpress.co.uk|themoorlander.co.uk|thescarboroughnews.co.uk|thesouthernreporter.co.uk|thestar.co.uk|tipperarylive.ie|torbayweekly.co.uk|totallysnookered.com|tyronecon.co.uk|tyronecourier.co.uk|ulstergazette.co.uk|wakefieldexpress.co.uk|warwickshireworld.com|waterfordlive.ie|wigantoday.net|worksopguardian.co.uk|yorkshireeveningpost.co.uk|yorkshirepost.co.uk|yourlurgan.com
 ||html-load.com^$script,domain=femmeactuelle.fr
@@ -6913,6 +6916,16 @@ adbull.me,bravofly.com,cdromance.com,download.pixelexperience.org,ernesto.it,fcp
 affiliatefix.com,altenen.is,babia.to,beermoneyforum.com,cracking.org,craxpro.io,gearspace.com,germancarforum.com,gleaks.pro,hifivision.com,landyzone.co.uk,minebbs.com,myiptvforum.com,nullcave.pro,nullforums.net,reef2reef.com,technofino.in,vi-control.net,waskucity.com,worldofiptv.com,woxmax.com##.samBannerUnit
 /\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,domain=analdin.com|bestjavporn.com|ero-anime.website|hdpornflix.com|javdock.com|javtiful.com|onscreens.me|supjav.com|thefantazy.com|up4fun.top,third-party
 /\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,domain=love4porn.com|suptube.com|upload-pics.com,~third-party
+pornhub.com,pornhub.org##.livesex
+||vidstur.com/ads/preroll?
+enf-cmnf.cc##.enfcmnf-adblock
+||upday.com/api/ads/
+upday.com##div[data-ad-unless]
+upday.com##section[aria-label="More from the web"]
+cum.st##a[target="_blank"][href^="https://go."][href*=".com/"]
+buondua.com##.main-body > div:not([class]):has(> style)
+buondua.com##.bottom-articles > div:not([class]):has(> style)
+buondua.com##div.navbar-item[onclick="openTextLink()"]
 cuevana3.sc###--imp
 bo3.gg##div[class*="partner-top-manager"]
 bo3.gg##.c-table-cell-match-odds
@@ -16178,6 +16191,7 @@ browsershots.org#@#.advert_area
 ||abpjs23.com^
 ||abpsasragza.in^
 ||abqghnrv.com^
+||abqkdvrsltzde.site^
 ||abrahamairwayscurried.cyou^
 ||abrasiveslayerrequires.com^
 ||abretacidify.cfd^
@@ -16629,6 +16643,7 @@ browsershots.org#@#.advert_area
 ||aiocwtzty.com^
 ||aiqidwcfrm.com^
 ||airconditionstrodefist.com^
+||airdatecully.com^
 ||aireencurl.com^
 ||airmassdalethsdisbar.cyou^
 ||airplayfallenjoel.cyou^
@@ -16735,6 +16750,7 @@ browsershots.org#@#.advert_area
 ||aljbusvenybfw.website^
 ||aljkryfu.in^
 ||alkhwvzuifbeu.website^
+||alkoxytamarin.cyou^
 ||alkumanrrhoxp.website^
 ||alldatenow.com^
 ||allegianceenableselfish.com^
@@ -16766,6 +16782,7 @@ browsershots.org#@#.advert_area
 ||alowpirl.click^
 ||alphonso.tv^
 ||alpjlqibxyerhb.com^
+||alqlthodgvvix.site^
 ||alrlqhhhinp.com^
 ||alrunacassiecasque.cfd^
 ||alterassumeaggravate.com^
@@ -16956,6 +16973,7 @@ browsershots.org#@#.advert_area
 ||apvdr.com^
 ||apxcacok.in^
 ||apzptquixoyr.com^
+||aqbpdanzokwmt.space^
 ||aqfzufahshuk.in^
 ||aqle3.com^
 ||aqml.org^
@@ -17071,6 +17089,7 @@ browsershots.org#@#.advert_area
 ||asoptheseum.click^
 ||aspectvalet.com^
 ||asphaltlub.com^
+||asphaltorcanet.com^
 ||aspirationprogrammecontains.com^
 ||aspirincountryprofound.com^
 ||aspshalers.com^
@@ -17093,6 +17112,7 @@ browsershots.org#@#.advert_area
 ||astoopolitet.org^
 ||astrologybacklightsinless.com^
 ||astronautlividlyreformer.com^
+||aswirldecayer.com^
 ||asybloqlkonal.website^
 ||asyzgvzheexiw.website^
 ||ataiyalstrays.com^
@@ -17104,6 +17124,7 @@ browsershots.org#@#.advert_area
 ||atheizeparts.com^
 ||atheneeresoap.cfd^
 ||athensfungatetriform.cfd^
+||athrongabalone.click^
 ||athwartwhoafat.com^
 ||athymybebleed.cyou^
 ||atifhylrgtiwx.online^
@@ -17348,6 +17369,7 @@ browsershots.org#@#.advert_area
 ||barnabaslinger.com^
 ||barnaclecocoonjest.com^
 ||barometercorrodingunease.com^
+||barraceviandinermia.cfd^
 ||barren-theory.com^
 ||barrensaskos.com^
 ||barrerrooked.rest^
@@ -17429,6 +17451,7 @@ browsershots.org#@#.advert_area
 ||bedcaseflexohusheen.cfd^
 ||bedewerknorhmndjinni.cfd^
 ||bedimsmandoer.click^
+||bedownplumply.cfd^
 ||bedpansopitehalma.cfd^
 ||bedraildogemartes.cfd^
 ||beduncestrakesbirths.cfd^
@@ -17452,6 +17475,7 @@ browsershots.org#@#.advert_area
 ||beingravers.cyou^
 ||beknowngluerszymoses.cfd^
 ||belabortechousyappers.cyou^
+||belatedexternal.com^
 ||belchedleud.click^
 ||beldooschae.com^
 ||beliefnormandygarbage.com^
@@ -17606,6 +17630,7 @@ browsershots.org#@#.advert_area
 ||bikiniscoproseendmost.cyou^
 ||bilaloclipper.cfd^
 ||bilgelaziesedam.cfd^
+||bilgeponja.cfd^
 ||bilsyndication.com^
 ||biltongmandala.com^
 ||bimkikamraw.in^
@@ -17654,6 +17679,7 @@ browsershots.org#@#.advert_area
 ||bjkfnkedcmxuh.com^
 ||bjnhcjgqwxaph.website^
 ||bjpgvtscpiohh.site^
+||bjqmchufrdxfm.online^
 ||bjqvhmyjsecq.com^
 ||bjsldgjjisnew.online^
 ||bjtbftnsaffhh.online^
@@ -17662,6 +17688,7 @@ browsershots.org#@#.advert_area
 ||bkabbgtmedzoy.online^
 ||bkdaubzr.com^
 ||bkfmhvimyuvvc.space^
+||bkixbtuqdbljh.online^
 ||bkjhqkohal.com^
 ||bkontegudnm.in^
 ||bkpepxqlotjzh.website^
@@ -17813,6 +17840,7 @@ browsershots.org#@#.advert_area
 ||boninsvipzgoc.site^
 ||bonjoursizers.cyou^
 ||bonnettaking.com^
+||bonnneschirker.com^
 ||bonokeepubylu.site^
 ||bonsaigoolstrees.cyou^
 ||bonusmaniac.com^
@@ -18086,6 +18114,7 @@ browsershots.org#@#.advert_area
 ||c0a2319282.com^
 ||c2eqhi2xgrtyubzvvpw6b4w.cfd^
 ||c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd^
+||c83miohllipfjwmzf.cfd^
 ||ca06ef821c.com^
 ||caabametonic.cyou^
 ||caahwq.com^
@@ -18113,10 +18142,12 @@ browsershots.org#@#.advert_area
 ||calamitymyselfprong.com^
 ||calcpol.com^
 ||calderaoutwell.com^
+||calechethorias.com^
 ||calemesmalts.rest^
 ||calixcarduuscanduc.cyou^
 ||callyourinformer.com^
 ||calmatokeekingniris.cfd^
+||calmerfunli.click^
 ||calvishdurani.rest^
 ||calypsosizing.click^
 ||calyxtissued.click^
@@ -18251,6 +18282,7 @@ browsershots.org#@#.advert_area
 ||ccpnyxrevzqes.online^
 ||ccrrnhwxxaied.online^
 ||ccyoqysilhgyd.site^
+||cczejyyfwijtj.site^
 ||cdakmcvjytvfm.website^
 ||cdceed.de^
 ||cdctwm.com^
@@ -18400,6 +18432,7 @@ browsershots.org#@#.advert_area
 ||chimneycowyardanoints.cfd^
 ||chinengorge.cfd^
 ||chinesecongressawake.com^
+||chintsligablenutmegs.cfd^
 ||chipcarreecasten.cyou^
 ||chithemicherygasbags.cfd^
 ||chittakscreich.com^
@@ -18589,6 +18622,7 @@ browsershots.org#@#.advert_area
 ||cnwxcobwiviow.online^
 ||cnxuihheghjhq.website^
 ||coacheeeloined.com^
+||coalbinreenge.com^
 ||coalyelves.com^
 ||coaptedfuzees.cfd^
 ||coarctlaxly.com^
@@ -18632,6 +18666,7 @@ browsershots.org#@#.advert_area
 ||coldflownews.com^
 ||coldhighlight.com^
 ||coldnessswarthyclinic.com^
+||colimalipid.rest^
 ||collectbladders.com^
 ||collidedecreed.rest^
 ||cololaquarry.click^
@@ -18863,6 +18898,7 @@ browsershots.org#@#.advert_area
 ||creativeformatsnetwork.com^
 ||creativesumo.com^
 ||creepy-frame.com^
+||creeshbacksey.cfd^
 ||crepeyfrogged.com^
 ||crepgate.com^
 ||crepysifters.click^
@@ -19086,6 +19122,7 @@ browsershots.org#@#.advert_area
 ||dandlerguaninsanita.cfd^
 ||danesuffocate.com^
 ||dangenaling.com^
+||danglersla.cyou^
 ||dannockroak.click^
 ||dantaradiohd.net^
 ||dantbritingd.club^
@@ -19165,6 +19202,7 @@ browsershots.org#@#.advert_area
 ||deccaeycnc.com^
 ||decerndatsuns.click^
 ||dechloghoghood.click^
+||deciarepredawn.rest^
 ||decide.dev^
 ||decimalair.com^
 ||decimalediblegoose.com^
@@ -19282,6 +19320,7 @@ browsershots.org#@#.advert_area
 ||deymalaise.com^
 ||dfbuahiebtjcu.space^
 ||dfdgfruitie.xyz^
+||dfdhwhjjodmmw.site^
 ||dfdlicqugsbo.com^
 ||dfdmrfaafkliu.online^
 ||dfifgtileuypv.com^
@@ -19351,6 +19390,7 @@ browsershots.org#@#.advert_area
 ||dingusafrete.com^
 ||diningsovereign.com^
 ||dinkiesdauded.rest^
+||dinmontreoillobola.cyou^
 ||dinnedtarpon.click^
 ||dinomysstorm.com^
 ||dinoyxdywaaxja.com^
@@ -19769,6 +19809,7 @@ browsershots.org#@#.advert_area
 ||eafheomvxy.com^
 ||eafplbohfueml.space^
 ||eagylmlymkcce.online^
+||eahmghgkccmlv.site^
 ||eaieyslauyhdc.online^
 ||ealariiuckkig.site^
 ||eamnfbulxcxwi.site^
@@ -19991,6 +20032,7 @@ browsershots.org#@#.advert_area
 ||emxdgt.com^
 ||emydodelet.cfd^
 ||emzlofzshugmc.website^
+||emzofinpvyqiz.online^
 ||enamelhurdleunpaid.com^
 ||enamoravogramwakore.cfd^
 ||enarmemeowingjohn.cfd^
@@ -20062,6 +20104,7 @@ browsershots.org#@#.advert_area
 ||eoredi.com^
 ||eosaedvbjx.com^
 ||eosinesfacks.com^
+||epcyrval.com^
 ||epeustowheesdisple.cfd^
 ||epicclicks.net^
 ||epicgameshubham.com^
@@ -20227,6 +20270,7 @@ browsershots.org#@#.advert_area
 ||ext-jscdn.com^
 ||extend.tv^
 ||exterminatordesperate.com^
+||extollsjara.com^
 ||extrasmall-title.pro^
 ||extremereach.io^
 ||extroverted-election.com^
@@ -20242,6 +20286,7 @@ browsershots.org#@#.advert_area
 ||eyeviewads.com^
 ||eyleaxmghlrrb.space^
 ||eyreknagged.rest^
+||eysxsaoyixgfa.space^
 ||ezcgojaamg.com^
 ||ezexfzek.com^
 ||ezkgsrorgutzi.space^
@@ -20334,6 +20379,7 @@ browsershots.org#@#.advert_area
 ||fbcdn2.com^
 ||fbdata-edt.com^
 ||fbetlixgee.eu^
+||fbidvmydriqes.com^
 ||fbnqeuylrugtl.online^
 ||fbpqqxhfnryaf.website^
 ||fbqssastwcyjg.website^
@@ -20493,6 +20539,7 @@ browsershots.org#@#.advert_area
 ||fkueojwbncayz.space^
 ||fkwvgofeidyde.website^
 ||fkzovmouhli.com^
+||flackethatress.com^
 ||flairadscpc.com^
 ||flakersswirled.com^
 ||flamesquiringagnatic.cyou^
@@ -20564,6 +20611,7 @@ browsershots.org#@#.advert_area
 ||focmngrznddkz.online^
 ||focusameneducation.com^
 ||fofwpusk.com^
+||fogavokygysypa.com^
 ||foghug.site^
 ||fohbwgyxourjz.online^
 ||foiadhsltuock.site^
@@ -20706,6 +20754,7 @@ browsershots.org#@#.advert_area
 ||ftjcfx.com^
 ||ftkpawufdzwvy.online^
 ||ftmcomfqtkzlo.site^
+||ftnxbtszevqxn.site^
 ||fto94l91vh9g5ucxl6y1.rest^
 ||ftqaoghnowac.com^
 ||ftv-publicite.fr^
@@ -20759,6 +20808,7 @@ browsershots.org#@#.advert_area
 ||fwahajqf.in^
 ||fweezkrcutmcn.site^
 ||fwgoogxackrqd.online^
+||fwimuevmitnib.site^
 ||fwmrm.net^
 ||fwnorokfdrvmt.website^
 ||fwnvfwpa.com^
@@ -20812,6 +20862,7 @@ browsershots.org#@#.advert_area
 ||galyacspates.com^
 ||gambadudman.com^
 ||gambar123.com^
+||gambledambrein.com^
 ||gambleshenwifegeneal.cyou^
 ||gambonepilot.click^
 ||gamdiaumbrildevoir.cfd^
@@ -21180,6 +21231,8 @@ browsershots.org#@#.advert_area
 ||grainporn.com^
 ||grallichalvas.com^
 ||granddadfindsponderous.com^
+||grandiose-object.com^
+||granestweagill.cyou^
 ||grantgauntyhornier.cyou^
 ||granular-reflection.com^
 ||graptahaffat.com^
@@ -21252,6 +21305,7 @@ browsershots.org#@#.advert_area
 ||gtapbudizfedw.site^
 ||gtbdhr.com^
 ||gtboyumajcson.online^
+||gtehallavgcon.online^
 ||gtfhxnzvbdaig.space^
 ||gtfphkejfimwz.space^
 ||gttmtqoxwvuwf.website^
@@ -21329,6 +21383,7 @@ browsershots.org#@#.advert_area
 ||gzkzidlwj.com^
 ||gzlqxjxjdnkhn.online^
 ||gzlzsivmgbooh.space^
+||gzoqztywjpzen.online^
 ||gzvtlzehaeccw.website^
 ||gzzpetenibvnb.website^
 ||h12-media.com^
@@ -21617,6 +21672,7 @@ browsershots.org#@#.advert_area
 ||hjunjixcdjgua.space^
 ||hjwioiajtspxy.online^
 ||hjyhvxdzawlwv.site^
+||hjyidtdtpxhan.space^
 ||hjyqemsysixzs.site^
 ||hjyumtm65zzv4pc5bytjf.rest^
 ||hjzfncxfojt.com^
@@ -21635,6 +21691,8 @@ browsershots.org#@#.advert_area
 ||hlserve.com^
 ||hlwbjfufqzlwc.site^
 ||hlzzjtdghrvak.online^
+||hmdlzatcetxaf.website^
+||hmkqqiynngjow.website^
 ||hmmagmmfcrld.com^
 ||hmnjkndesffag.online^
 ||hmrgdccbkg.com^
@@ -21645,6 +21703,7 @@ browsershots.org#@#.advert_area
 ||hnawhikpsdwbv.space^
 ||hncfpzkqjtgdq.site^
 ||hncotgjzlxzze.website^
+||hnfajyphfcvqq.site^
 ||hnfhabdkijkqo.site^
 ||hnlfpaeoqywud.online^
 ||hnotcyv.com^
@@ -21675,6 +21734,7 @@ browsershots.org#@#.advert_area
 ||hollow-mortgage.pro^
 ||holmiumsedatecaplets.cfd^
 ||holsteracool.com^
+||holyexpect.rest^
 ||homedjupon.click^
 ||homelybottle.com^
 ||homelyphonic.click^
@@ -21867,6 +21927,7 @@ browsershots.org#@#.advert_area
 ||hzoebyponmdwz.space^
 ||hzqdgoussuofm.site^
 ||hzr0dm28m17c.com^
+||hzrszlbevpkww.online^
 ||hzssqdfpqxlhw.website^
 ||i21p1x77ybno6q.rest^
 ||i993.com^
@@ -22060,6 +22121,7 @@ browsershots.org#@#.advert_area
 ||indyvnqumiryu.space^
 ||inebhnvsejbrx.online^
 ||inermimudrocksaut.cfd^
+||inesitebecalm.com^
 ||inestimablereddencloset.com^
 ||inexhaustiblenormcall.com^
 ||infantile-demand.pro^
@@ -22157,6 +22219,7 @@ browsershots.org#@#.advert_area
 ||ioddxtczfheau.space^
 ||iodismpol.click^
 ||ioefusyvpeavo.space^
+||iofbraula.com^
 ||iogjhbnoypg.com^
 ||iohzpqbwlvqog.space^
 ||ioniloyaler.cyou^
@@ -22180,6 +22243,7 @@ browsershots.org#@#.advert_area
 ||iqhpmdeiqlyor.website^
 ||iqlytcmnfnkag.site^
 ||iqpqbhqanxgem.site^
+||iquvwcjntyfiw.site^
 ||iqxwrpgefakdi.online^
 ||iracundbridger.cfd^
 ||iredirect.net^
@@ -22196,8 +22260,10 @@ browsershots.org#@#.advert_area
 ||irydxyrhbilvn.site^
 ||isabellaentire.com^
 ||isawthenews.com^
+||isbcnxwhogfqj.site^
 ||isboost.co.jp^
 ||ischarmusicotarn.cfd^
+||isfmhzoyfqkrw.online^
 ||isletahumilis.click^
 ||isoamylhagbuts.com^
 ||isoflorcowponydrawees.cfd^
@@ -22219,6 +22285,7 @@ browsershots.org#@#.advert_area
 ||iterateparchy.com^
 ||iterwainer.com^
 ||itisgudgrkvxn.site^
+||itlgmzaieraci.online^
 ||itostairyguttler.cyou^
 ||itponytaa.com^
 ||itpqckagkorfo.space^
@@ -22256,6 +22323,7 @@ browsershots.org#@#.advert_area
 ||ixbrdykmup.com^
 ||ixcnbqid.com^
 ||ixfbyzmamkeol.space^
+||ixiabeards.click^
 ||ixkrvoclhdjtj.website^
 ||ixkwmkvldknyj.space^
 ||ixngbsrdqavgp.space^
@@ -22334,6 +22402,7 @@ browsershots.org#@#.advert_area
 ||jbsotkpqajdfm.website^
 ||jbvfuzvjvte75x.rest^
 ||jbwj6158e9rbk2cru.cfd^
+||jbzfufqjmksre.online^
 ||jc29kyhiyn73vrl7t3ek9o.cfd^
 ||jcgqxfpckqbxyh.com^
 ||jcieycddarkfo.space^
@@ -22374,6 +22443,7 @@ browsershots.org#@#.advert_area
 ||jfednuvsasfyg.site^
 ||jfjle4g5l.com^
 ||jfkafbywbcgqh.space^
+||jfkxl3cpc366o6r7lx3crh84ng.rest^
 ||jflautbxqkiiw.site^
 ||jfwyibhc.com^
 ||jfxhyeeljtia.com^
@@ -22442,6 +22512,7 @@ browsershots.org#@#.advert_area
 ||jmtlzprgaruaj.space^
 ||jnbhi.com^
 ||jnekoiingpfvr.website^
+||jnlrpylxhxanm.website^
 ||jnogqlwsgvmer.website^
 ||jnswzmqfvzmfib.com^
 ||jnxm2.com^
@@ -22463,6 +22534,7 @@ browsershots.org#@#.advert_area
 ||jouwaikekaivep.net^
 ||jovial-currency.pro^
 ||joviallength.com^
+||jovovfvzdqfhr.space^
 ||joydztyaambgn.site^
 ||joyfullybarn.com^
 ||joysswotted.click^
@@ -22495,6 +22567,7 @@ browsershots.org#@#.advert_area
 ||jrylxtnmayoom.online^
 ||js2json.com^
 ||js7k.com^
+||jsawjmnjkotkq.space^
 ||jsbpqnvraflghc.com^
 ||jscount.com^
 ||jsdelvr.com^
@@ -22731,6 +22804,7 @@ browsershots.org#@#.advert_area
 ||kiluckdombeya.click^
 ||kimbcmprbzjed.online^
 ||kimberlite.io^
+||kimevfuhzquno.website^
 ||kimgpteadkvpd.space^
 ||kindjalfuses.com^
 ||kindlestorsion.com^
@@ -22749,6 +22823,7 @@ browsershots.org#@#.advert_area
 ||kirtlesaunas.cyou^
 ||kirujh.com^
 ||kishkeenocyte.com^
+||kisqahpiw.in^
 ||kitchiepinnet.com^
 ||kivsqeribqemo.online^
 ||kiwanisosamin.com^
@@ -22870,6 +22945,7 @@ browsershots.org#@#.advert_area
 ||ksxkvyzhpiabi.space^
 ||ksyibwnigfijv.space^
 ||ktkjmp.com^
+||ktmzpmweodjmz.online^
 ||ktnhxgllzhmhp.site^
 ||ktsiayevaxkoj.online^
 ||ktxajexoooiso.space^
@@ -23036,6 +23112,7 @@ browsershots.org#@#.advert_area
 ||lcqncipmxvelsw.com^
 ||lcruymmwjdab.com^
 ||lcwskakfwsyra.space^
+||lcygccpvfguws.online^
 ||lcygixfi.in^
 ||ldbcpitschnvz.space^
 ||ldbjbcfwghpw.com^
@@ -23128,6 +23205,7 @@ browsershots.org#@#.advert_area
 ||libertystmedia.com^
 ||libjtzkkrvcqu.website^
 ||libtl.com^
+||licuplhrpbvsc.online^
 ||lidburger.com^
 ||lievestcrasser.com^
 ||liftdna.com^
@@ -23262,6 +23340,7 @@ browsershots.org#@#.advert_area
 ||loosebasis.com^
 ||loosesection.com^
 ||lopsideddebate.com^
+||lorbvzbwuswno.site^
 ||loricaedryinid.cyou^
 ||lorienvampey.rest^
 ||losobo.xyz^
@@ -23301,6 +23380,7 @@ browsershots.org#@#.advert_area
 ||lr-in.com^
 ||lrabpzlebrgxh.website^
 ||lrfikwde.com^
+||lrgvzpepabsdd.space^
 ||lrhgxfdxkjhvy.site^
 ||lroakouvogefs.website^
 ||lrtlnxbyjlfjp.online^
@@ -23380,6 +23460,7 @@ browsershots.org#@#.advert_area
 ||lykxfzcyvrsjt.site^
 ||lynnekahunas.cyou^
 ||lyricslocusvaried.com^
+||lysasfov.com^
 ||lzatwxadvadqz.site^
 ||lzbgekdtxse.com^
 ||lziawdwi.in^
@@ -23464,6 +23545,7 @@ browsershots.org#@#.advert_area
 ||manwisetitman.com^
 ||maoistshellers.com^
 ||maper.info^
+||mapleundate.click^
 ||mappilaaverrer.com^
 ||mappycentare.com^
 ||maraisbowtie.com^
@@ -23556,11 +23638,14 @@ browsershots.org#@#.advert_area
 ||mcepadnkovcy.in^
 ||mcgo2.com^
 ||mcizas.com^
+||mcmmrbnqxqtaa.site^
 ||mcppsh.com^
 ||mcpuwpsh.com^
+||mcr5m226p1ykjb1nlfkgyf8mnl.cfd^
 ||mcrqobitegdlk.space^
 ||mcupugojztic.in^
 ||mczbf.com^
+||mdnvmauyosifu.site^
 ||mdqvsldvuganw.website^
 ||mdtxlejxyazvg.online^
 ||mdwalochrmnsy.online^
@@ -23626,6 +23711,7 @@ browsershots.org#@#.advert_area
 ||metesaxially.com^
 ||methodydiaxon.cyou^
 ||metholwigging.click^
+||metoponseizin.cyou^
 ||metricswpsh.com^
 ||mfadsrvr.com^
 ||mfcewkrob.com^
@@ -23650,6 +23736,7 @@ browsershots.org#@#.advert_area
 ||mhjaqbwtbddre.online^
 ||mhkghwypoeafq.online^
 ||mhnzcdghwawjvq.com^
+||mhoivviacfglj.site^
 ||mhpy9etjz1tziwrznzmv.rest^
 ||mhsjbnysyqphv.online^
 ||mhuavwvdvdkbg.website^
@@ -23739,6 +23826,7 @@ browsershots.org#@#.advert_area
 ||mitresaxillae.com^
 ||miuxvxlbkbsby.space^
 ||mixpo.com^
+||mjgsjmauezibe.website^
 ||mjkdeysdrckyv.website^
 ||mjlrssyhioj.com^
 ||mjmhsbnuiengm.com^
@@ -23756,6 +23844,7 @@ browsershots.org#@#.advert_area
 ||mkqecvitrohbh.online^
 ||mks98.com^
 ||mkwvbwevslxfc.website^
+||mkxf1bjz7f19k6umzb.cfd^
 ||ml314.com^
 ||mladedda.net^
 ||mlbubpklvtpnh.site^
@@ -23847,6 +23936,7 @@ browsershots.org#@#.advert_area
 ||montkpl.top^
 ||montlusa.top^
 ||monu.delivery^
+||monugkcokxrjb.online^
 ||monumentsmaterialeasel.com^
 ||mookie1.com^
 ||moondogwhindle.cfd^
@@ -23998,6 +24088,7 @@ browsershots.org#@#.advert_area
 ||mwwuamuvjrjtg.online^
 ||mwzhuxygitaqz.space^
 ||mxfqemzyjkwz.com^
+||mxlozseyvrocs.website^
 ||mxplkedtbwlqx.site^
 ||mxptint.net^
 ||mxsilfdsmdpg.com^
@@ -24149,6 +24240,7 @@ browsershots.org#@#.advert_area
 ||netyra.info^
 ||neurismredpoll.rest^
 ||nevepxziiishx.website^
+||nevynuwupyroke.com^
 ||new-incoming.email^
 ||new-programmatic.com^
 ||newbluetrue.xyz^
@@ -24254,6 +24346,7 @@ browsershots.org#@#.advert_area
 ||nndplagpjtdtp.site^
 ||nngtoklcnfrix.space^
 ||nnjiqabhbrvas.space^
+||nnnsucpxmoqtd.space^
 ||nnowa.com^
 ||nnvnahyfjlbwt.website^
 ||nnysayhnidgoi.site^
@@ -24444,6 +24537,7 @@ browsershots.org#@#.advert_area
 ||o18.link^
 ||o2c7dks4.de^
 ||o2t5fhgqxluyw2kphcx7.cfd^
+||o5ewhfx38586erle226q212k8241je.rest^
 ||o5wmnigm3u5jr9o93.cfd^
 ||o6lgc879rvmzy9yb9u6i8hbm.rest^
 ||o6z2a2kq8fatj3ch0x5ow6v82ha2gja8x8c7w6pc5gx2ls0zia7bx1n28b5d.com^
@@ -24542,6 +24636,7 @@ browsershots.org#@#.advert_area
 ||offsideweaned.com^
 ||offspringthisscarcely.com^
 ||ofgfkiot.in^
+||ofkosfvlbkkmo.space^
 ||ofnwtvzgfkcja.site^
 ||ofpagrfix.in^
 ||ofsibrhrorknd.website^
@@ -24874,6 +24969,7 @@ browsershots.org#@#.advert_area
 ||ovl5wpmtgytz8qch92ilkxkektpr.cfd^
 ||ovmcyefpakkjg.online^
 ||ovmg7ekv6vktn1rno9e.rest^
+||ovoayvfugmqem.site^
 ||ovofagdhgjqqx.site^
 ||ovpniyavjvob.com^
 ||ovruknswzigha.site^
@@ -24893,6 +24989,7 @@ browsershots.org#@#.advert_area
 ||owxjywbradusj.online^
 ||owzdrtjsqapjl.space^
 ||oxado.com^
+||oxamidekinsmenfloc.cyou^
 ||oxbbzxqfnv.com^
 ||oxfudbdouvcfl.online^
 ||oxlffequrkka.com^
@@ -24918,6 +25015,7 @@ browsershots.org#@#.advert_area
 ||oyqkuoipkvmxge.com^
 ||oz5uwflvlvwxi4z3jhgc2hxy.cfd^
 ||ozclmgmwkial.com^
+||ozfcriebzdsiw.website^
 ||ozkpzubzu.in^
 ||ozmhnuixcnqzw.site^
 ||oznsetopzuhuj.online^
@@ -25023,6 +25121,7 @@ browsershots.org#@#.advert_area
 ||pastysupples.com^
 ||patakaendymal.top^
 ||patencyviddhal.com^
+||pateraacaleph.com^
 ||patgsrv.com^
 ||pathicmerakflagons.cfd^
 ||patholescheatooplast.cfd^
@@ -25424,6 +25523,7 @@ browsershots.org#@#.advert_area
 ||positivelyassertappreciation.com^
 ||possibilityfoundationwallpaper.com^
 ||postback.info^
+||postbagschemes.rest^
 ||postrelease.com^
 ||potawe.com^
 ||potdarmottoed.com^
@@ -25588,6 +25688,7 @@ browsershots.org#@#.advert_area
 ||pscyheuslccff.space^
 ||psedwm.com^
 ||pshfhxtorjcpl.website^
+||pskatfevttlam.online^
 ||psnxiljx.com^
 ||psovieagility.com^
 ||psserffgkfkcf.website^
@@ -25821,6 +25922,7 @@ browsershots.org#@#.advert_area
 ||qjzrfhuri.com^
 ||qkdfixuszyxjs.space^
 ||qkdleoztdywkcn.com^
+||qkglxhmckduqt.website^
 ||qkhjkrloaamgb.site^
 ||qkhzziyvncwio.website^
 ||qkmaugeejfc.com^
@@ -25868,6 +25970,7 @@ browsershots.org#@#.advert_area
 ||qqkdleucxnanx.site^
 ||qqqqsyndjeiiv.online^
 ||qqrjliivwakm.com^
+||qqrwwchdvoadw.online^
 ||qqylrvnxfvzuo.space^
 ||qr-player-new.com^
 ||qratvdnilbvaw.space^
@@ -26079,6 +26182,7 @@ browsershots.org#@#.advert_area
 ||rcvlink.com^
 ||rcvlinks.com^
 ||rcyanwrt.in^
+||rcypwmttxjgsj.online^
 ||rddywd.com^
 ||rdhrtfdrttyuyk.site^
 ||rdjhnucipcrbr.site^
@@ -26191,6 +26295,7 @@ browsershots.org#@#.advert_area
 ||reminttarbox.click^
 ||remipedlerwa.cfd^
 ||remissapricothomey.com^
+||remnantclowre.com^
 ||remrevote.com^
 ||renamereptiliantrance.com^
 ||rencessedessations.com^
@@ -26337,9 +26442,11 @@ browsershots.org#@#.advert_area
 ||rivageaerily.cfd^
 ||riveledstyrol.com^
 ||riverhit.com^
+||riyalbulakrevie.cfd^
 ||rjfxxciv.com^
 ||rjgfvejdujegg.site^
 ||rjrxlzgupvnes.website^
+||rjuhvbzhuu.com^
 ||rjw4obbw.com^
 ||rjzkpjycwcmuh.space^
 ||rkgwzfwjgk.com^
@@ -26427,6 +26534,7 @@ browsershots.org#@#.advert_area
 ||roquistaglaos.rest^
 ||rorivestal.cfd^
 ||rorypelorus.com^
+||rosalynmummer.click^
 ||rosaswertia.com^
 ||rosilloipomoea.cyou^
 ||rosingmodemsnapps.cfd^
@@ -26717,6 +26825,7 @@ browsershots.org#@#.advert_area
 ||scnd-tr.com^
 ||scoffssaggard.click^
 ||sconvtrk.com^
+||scopateambrica.click^
 ||scorchads.com^
 ||scornfulleg.com^
 ||scosxdbbwvujd.online^
@@ -26808,6 +26917,7 @@ browsershots.org#@#.advert_area
 ||sensitiveclick.com^
 ||sensizespae.com^
 ||sentimentrichfling.org^
+||seoborqlflfce.online^
 ||sepoygalliot.com^
 ||seppndkhrmpcn.website^
 ||septimetowcestos.cyou^
@@ -26949,6 +27059,7 @@ browsershots.org#@#.advert_area
 ||siresbearm.com^
 ||sireundermineoperative.com^
 ||sirexrawbonebrager.cfd^
+||sirupedspitz.click^
 ||sirupsdugdug.com^
 ||sisalamerica.rest^
 ||sisseth.com^
@@ -27021,6 +27132,7 @@ browsershots.org#@#.advert_area
 ||slyestjeg.com^
 ||smaato.net^
 ||smacfxrtfwqgdi.com^
+||smairhccrpzpt.online^
 ||smallbruisedfollowing.com^
 ||smallestpawsmention.com^
 ||smallfunnybears.com^
@@ -27183,6 +27295,7 @@ browsershots.org#@#.advert_area
 ||specklejobber.com^
 ||spectkuchean.com^
 ||speedingdeadlyplays.com^
+||speiredental.cyou^
 ||spellingdelicatessenremove.com^
 ||speltsleaned.cyou^
 ||spendsdetachment.com^
@@ -27491,6 +27604,7 @@ browsershots.org#@#.advert_area
 ||sxhtmylooxhxj.site^
 ||sxjucumuasmes.space^
 ||sxprbcyqrwg.com^
+||sxxhadrnzaefi.online^
 ||sxxpfaqdgekfb.website^
 ||sxzrwvidonkqe.space^
 ||syceesamekhsalumnae.cfd^
@@ -27619,6 +27733,7 @@ browsershots.org#@#.advert_area
 ||tcobmlhxqzgfc.site^
 ||tconqzigfcxxz.website^
 ||tcpcharms.com^
+||tcrqjegxctbbe.space^
 ||tcstxkpvhvsjy.space^
 ||tcyambsawlm.in^
 ||tdalhavsnsokt.space^
@@ -27635,6 +27750,7 @@ browsershots.org#@#.advert_area
 ||techiteration.com^
 ||technoratimedia.com^
 ||teckdispope.com^
+||tectureacarari.com^
 ||tedderlicketyselt.cyou^
 ||tedgegaster.click^
 ||teemedgoose.cyou^
@@ -27759,6 +27875,7 @@ browsershots.org#@#.advert_area
 ||tibacta.com^
 ||tibicencoelect.click^
 ||tiburontubules.com^
+||tickereudemon.com^
 ||tickleddunairwae.cyou^
 ||tidaltv.com^
 ||tidyingwildly.com^
@@ -28213,6 +28330,7 @@ browsershots.org#@#.advert_area
 ||udmixzbnlymp.com^
 ||udmserve.net^
 ||udrnrtbwaqdug.website^
+||udttmqhznzaij.site^
 ||uduoabgws.com^
 ||udvgqxiykaq.com^
 ||udvjfomfikxim.site^
@@ -28288,6 +28406,7 @@ browsershots.org#@#.advert_area
 ||ump3hr3k2myr5i8on4n7ixbrx6rn25li2u.cfd^
 ||umplcjvqwpt.com^
 ||umppzuuvjgbjs.website^
+||umpqhugcwzrxp.online^
 ||umtudo.com^
 ||umuoekkwazn.com^
 ||umvgapsyxpbcj.site^
@@ -28449,6 +28568,7 @@ browsershots.org#@#.advert_area
 ||uraeusanisol.com^
 ||uramidobrimly.com^
 ||uramylypcuzwt.online^
+||uranineaaliis.com^
 ||uranylsroovedsaughs.cyou^
 ||urbanfungose.com^
 ||urctjcltnungf.online^
@@ -28625,6 +28745,7 @@ browsershots.org#@#.advert_area
 ||vbanmbaiangox.online^
 ||vbfwzrjbzn.com^
 ||vbhvnupgrjtgj.com^
+||vbtiorreimfsp.space^
 ||vbtrax.com^
 ||vbvfxsnjzqgfo.site^
 ||vbxempsqpkinx.online^
@@ -28872,6 +28993,7 @@ browsershots.org#@#.advert_area
 ||vrtzads.com^
 ||vruipkstltkax.site^
 ||vrvofaksxlcnt.space^
+||vryamhvabo.in^
 ||vs3.com^
 ||vslqxd.com^
 ||vssoelsr.com^
@@ -28978,6 +29100,7 @@ browsershots.org#@#.advert_area
 ||waqool.com^
 ||wardenvacoufermines.cyou^
 ||warhealthy.com^
+||warishalmsful.cyou^
 ||warlesswelder.com^
 ||warlikecouple.com^
 ||warliketruck.com^
@@ -29077,6 +29200,7 @@ browsershots.org#@#.advert_area
 ||weligillysies.com^
 ||welirhussecy.cfd^
 ||wellhello.com^
+||welllitlack.pro^
 ||wellworn-lead.com^
 ||wendelstein-1b.com^
 ||wenfribble.com^
@@ -29131,6 +29255,7 @@ browsershots.org#@#.advert_area
 ||whinemalnutrition.com^
 ||whiprayoutkill.com^
 ||whireclogomod.com^
+||whirlerrousedsmeeks.cfd^
 ||whirlitmo.click^
 ||whirlpelerin.com^
 ||whirlwind-expression.com^
@@ -29249,6 +29374,7 @@ browsershots.org#@#.advert_area
 ||wmdxykxavgudx.online^
 ||wmeodfqac.in^
 ||wmjzkswydpcbj.website^
+||wmkawlowmenaq.site^
 ||wmpeeumxqws.com^
 ||wmptcd.com^
 ||wmptctl.com^
@@ -29425,6 +29551,7 @@ browsershots.org#@#.advert_area
 ||wynnscanela.com^
 ||wynvalur.com^
 ||wytingpuffingfattily.cyou^
+||wyurgrvzpkkwr.online^
 ||wyvercasus.com^
 ||wzajztbskrwlc.space^
 ||wzisuback.in^
@@ -29443,6 +29570,7 @@ browsershots.org#@#.advert_area
 ||xacxhrimbwaqz.space^
 ||xad.com^
 ||xadsmart.com^
+||xafxwykozwrkk.space^
 ||xaibvoihtalrd.space^
 ||xalheuhazmwiq.online^
 ||xaopakrqjqnkk.space^
@@ -29482,6 +29610,7 @@ browsershots.org#@#.advert_area
 ||xejgagdvlelvc.site^
 ||xeknmfawacwbl.online^
 ||xerasiacyamidcloop.cyou^
+||xerogeldhoteetichel.cfd^
 ||xertdrlq.com^
 ||xezuzkxp.com^
 ||xfbknhlkzqwxz.online^
@@ -29508,6 +29637,7 @@ browsershots.org#@#.advert_area
 ||xhymitti.in^
 ||xifepvbqbwc.com^
 ||xihqafom.in^
+||xiiuidxhkferx.site^
 ||ximybkpxwu.com^
 ||xiqidkqtffeqg.online^
 ||xirmutvuroj.in^
@@ -29520,6 +29650,7 @@ browsershots.org#@#.advert_area
 ||xjmjxjq.com^
 ||xjokysmaaoipz.space^
 ||xjuasynfqqqcz.site^
+||xjvucoorsbmrw.site^
 ||xjyzuvwjcvixx.space^
 ||xjzkkbfqfotbc.space^
 ||xkfygwyqbecbr.online^
@@ -29652,6 +29783,7 @@ browsershots.org#@#.advert_area
 ||xyynsnbelmzzq.site^
 ||xyz0k4gfs.xyz^
 ||xz0wefju.fun^
+||xzhxilxynchxk.space^
 ||xzhzykhlrlisi.website^
 ||xzkhpowjz7wty329.cfd^
 ||xzmnwxbozpywv.site^
@@ -29683,6 +29815,7 @@ browsershots.org#@#.advert_area
 ||yaudnecia.com^
 ||yaupdizzy.com^
 ||yauponbotone.com^
+||yavmmrctdlhmg.site^
 ||yawalqbosnsyf.site^
 ||yawlalgae.click^
 ||yawncollaremotion.com^
@@ -29786,6 +29919,7 @@ browsershots.org#@#.advert_area
 ||yjkwdelcrirxp.site^
 ||yjmtrgosjgstz.space^
 ||yjndyqxuzly.com^
+||yjorrx61773427jni5n99z6pt7fyiz68ewyipvk.rest^
 ||yjpzkodmyavyz.online^
 ||yjrolqpqgpunr.space^
 ||yjxrfwqjkxreb.online^
@@ -29795,6 +29929,7 @@ browsershots.org#@#.advert_area
 ||ykiwsxywcnhul.site^
 ||yknqgkiumy.com^
 ||ykokhchmnjaao.website^
+||ykpfpdntsxeex.site^
 ||yldmgrimg.net^
 ||yllaris.com^
 ||ylpvvowmosgjn.space^
@@ -29849,6 +29984,7 @@ browsershots.org#@#.advert_area
 ||yperitedunitic.com^
 ||yperitegawgaw.cfd^
 ||ypgzkrusqqszf.online^
+||ypmtdbaoawg.com^
 ||ypuatunjazxgj.online^
 ||yqdjggozddach.website^
 ||yqggytghjlmdv.online^
@@ -29872,6 +30008,7 @@ browsershots.org#@#.advert_area
 ||yseaftztnuwjq.site^
 ||ysmdgkfncqxko.online^
 ||ysmzgkqchwtkf.online^
+||yswkllfhkyhih.site^
 ||ytdptytbrzrvz.site^
 ||ytip.org^
 ||ytldbtzj.com^
@@ -29922,6 +30059,7 @@ browsershots.org#@#.advert_area
 ||zaecwpvcecifc.online^
 ||zafossbwimwu.in^
 ||zaguanhagropelabial.cfd^
+||zahetrocjzaut.online^
 ||zaimads.com^
 ||zajkpruqrq.com^
 ||zamhwtyfwemsg.com^
@@ -29991,6 +30129,7 @@ browsershots.org#@#.advert_area
 ||zhqpnhfgadjdo.space^
 ||zhvxqaqnhtiow.site^
 ||zhwsixguoj.com^
+||ziabkguxbxmjy.site^
 ||ziaensqwaxzpu.online^
 ||ziametbaff.com^
 ||ziblm526ifz2k8.cfd^
@@ -30738,6 +30877,7 @@ browsershots.org#@#.advert_area
 ||certainchair.com^
 ||certainpapaya.pro^
 ||certainradish.com^
+||chalkstudio.quest^
 ||charmedoyster.com^
 ||charmingarea.com^
 ||charmingkite.com^
@@ -31085,6 +31225,7 @@ browsershots.org#@#.advert_area
 ||snowflakemoss.org^
 ||snowplain.biz^
 ||snowwaterfall.com^
+||sobersport.com^
 ||softbrass.com^
 ||soillilac.com^
 ||solidbead.biz^
@@ -31863,7 +32004,6 @@ browsershots.org#@#.advert_area
 ||acs.woolworths.com.au^
 ||ad.imp.joins.com^
 ||ad.ymcdn.org^
-||ads-api.stuff.co.nz^
 ||ads-api.videy.co^
 ||ads.talksport.com^
 ||ads.tvmnews.mt^
@@ -36831,6 +36971,7 @@ berkem.ru,canalporno.com,cartoonpornvideos.com,daily-sun.com,eksisozluk.com,goog
 chip.de,fnn.jp,gamesworld.de##.Ad
 genxy-net.com,kun.uz,m.3movs.com,m.alphaporno.com,m.aydin24haber.com,m.hellporno.com,m.lenta.ru,m.price.com.hk,m.sexu.com,m.xcum.com,m.yourlust.com,medipalette.lotte.co.jp,nikkan-gendai.com,otakuma.net,rank-king.jp,topics.smt.docomo.ne.jp##body .banner
 sp.manga.nicovideo.jp##div[style^="--ads-width:"]
+stroyobzor.ua##.bnr-section
 hindustantimes.com##.inArticleAdCarouselWrapper
 t-j.ru##div[data-tj-layout-id="subheader-banner"]
 t-j.ru##div[class^="_commentsWrap_"] > div[class^="_skeleton_"]
@@ -47782,6 +47923,9 @@ newduba.cn###jq_youxi
 ||normally97.com^
 ||aqcgskboy0.com^
 ||interesting44.com^
+||v4xu4huain.com^
+||wuq8jsvy8u.com^
+||joxgcqnnao.icu^
 ||overnight22.com^
 ||cwi7dgpfj.com^
 ||vcbqs4tmw.com^
@@ -78450,6 +78594,7 @@ _480x60-
 ||awvxvjmzoswzw.space^
 ||awvykqzkcdabd.site^
 ||awwzfykitvtbv.online^
+||awympsijsqtew.website^
 ||awzpvorsyltel.website^
 ||axabpelvjfqav.site^
 ||axbhjugezguyh.space^
@@ -79391,6 +79536,7 @@ _480x60-
 ||bnr.sys.lv^
 ||bnrdom.com^
 ||bnrhzqmmenger.site^
+||bnrotrulbejmt.space^
 ||bnrs.it^
 ||bnrsis.com^
 ||bnskqtckshqob.site^
@@ -80116,7 +80262,6 @@ _480x60-
 ||calamitynineteenthglide.com^
 ||calculationperildomestic.com^
 ||caleanjambee.qpon^
-||calechethorias.com^
 ||calinehigrastoat.cyou^
 ||caliphdikahawok.cyou^
 ||callalelel.info^
@@ -80495,6 +80640,7 @@ _480x60-
 ||cgbgdgcdmahpd.space^
 ||cgcshlpzacjjg.site^
 ||cgfiipllyfvmk.space^
+||cggihaajpjecj.website^
 ||cggtknnhmjedo.website^
 ||cggzzfkqfozyz.online^
 ||cgiaiptgdasfi.site^
@@ -80956,7 +81102,6 @@ _480x60-
 ||co5457chu.com^
 ||coactorchantor.com^
 ||coaidtaxiing.cyou^
-||coalbinreenge.com^
 ||coalbuffalo.com^
 ||coalitionconcessionbecause.com^
 ||coaqhbgliewbm.space^
@@ -82369,7 +82514,6 @@ _480x60-
 ||diningfreshmansavage.com^
 ||dinklyablates.com^
 ||dinmansennas.com^
-||dinmontreoillobola.cyou^
 ||dinomicrummies.com^
 ||dinosaurprinciples.com^
 ||dinsbetrlsiqc.space^
@@ -85395,6 +85539,7 @@ _480x60-
 ||fpiqxdyxxouwy.space^
 ||fpiwyyjsdxpph.online^
 ||fpjkarweguqyo.online^
+||fpjlioriwdleo.site^
 ||fplaqxdydhluw.site^
 ||fpnhzkvbascxn.space^
 ||fpofgwxhxtjaj.online^
@@ -87472,7 +87617,6 @@ _480x60-
 ||hmicggepjcpph.space^
 ||hmiozovxgweym.site^
 ||hmixfbvzhnh.com^
-||hmkqqiynngjow.website^
 ||hmmjtuwoseygq.space^
 ||hmooclcwehbec.online^
 ||hmphstained.com^
@@ -89280,6 +89424,7 @@ _480x60-
 ||jfwrongznqxwh.site^
 ||jfzcoyulqblry.space^
 ||jfzgxkkgnpilo.online^
+||jfzzoysbkgbyb.space^
 ||jg43iqqd.xyz^
 ||jgafrwlycdgtv.site^
 ||jgaxcxbbdbsuy.space^
@@ -89661,7 +89806,6 @@ _480x60-
 ||js-check.com^
 ||js.manga1000.top^
 ||jsadapi.com^
-||jsawjmnjkotkq.space^
 ||jscdn.online^
 ||jsfccvhydjrdr.space^
 ||jsfeedadsget.com^
@@ -90613,7 +90757,6 @@ _480x60-
 ||ktlhehgts.com^
 ||ktlwulkjhxmhb.space^
 ||ktmvzffnawzug.space^
-||ktmzpmweodjmz.online^
 ||ktnffoevvbaco.site^
 ||ktniifnh.com^
 ||ktntdbxqjmbqp.com^
@@ -91602,7 +91745,6 @@ _480x60-
 ||loppetickierbavoso.cyou^
 ||loqnomgwbsiel.site^
 ||loquenthankul.cfd^
-||lorbvzbwuswno.site^
 ||lordhelpuswithssl.com^
 ||lordtakosis.qpon^
 ||lordtroublessounding.com^
@@ -91705,7 +91847,6 @@ _480x60-
 ||lrcleftzsfupw.space^
 ||lrdacssiwbsne.site^
 ||lrewqauvucyws.site^
-||lrgvzpepabsdd.space^
 ||lrhayaqsckgrw.site^
 ||lrhkpzszyrhzl.site^
 ||lrieddklibrbq.space^
@@ -92619,7 +92760,6 @@ _480x60-
 ||mksybezxzkrty.online^
 ||mkszmtwseijwh.site^
 ||mktbqkzdzadrg.site^
-||mkxf1bjz7f19k6umzb.cfd^
 ||mkyafpcctqmyi.website^
 ||mkyebumhdrhsg.store^
 ||mkztpjfyppqpi.space^
@@ -93466,7 +93606,6 @@ _480x60-
 ||never2never.com^
 ||neverforgettab.com^
 ||neverthelessdepression.com^
-||nevynuwupyroke.com^
 ||newbiquge.org^
 ||newgatemoble.com^
 ||newingspolder.cfd^
@@ -93945,6 +94084,7 @@ _480x60-
 ||nqn7la7.de^
 ||nqnugcetgswly.online^
 ||nqoahhrkxtvsp.website^
+||nqonxwnnbnegi.site^
 ||nqoqrotklafsb.space^
 ||nqqqnyyceaypa.online^
 ||nqrmfxfrclxyx.space^
@@ -95281,7 +95421,6 @@ _480x60-
 ||ozarkuprears.click^
 ||ozbtkhflawdnt.online^
 ||ozcxapzkppgke.space^
-||ozfcriebzdsiw.website^
 ||ozfisiodlybdi.site^
 ||ozfxwlyarvwzy.site^
 ||ozikxjdxczhbg.online^
@@ -96687,7 +96826,6 @@ _480x60-
 ||psidrurally.qpon^
 ||psilemjexhttc.site^
 ||psjadixqzliqg.online^
-||pskatfevttlam.online^
 ||psma02.com^
 ||pspzqbzejhcme.site^
 ||psrxidtefbfzz.site^
@@ -96873,6 +97011,7 @@ _480x60-
 ||pvuznrtadztxu.space^
 ||pvvdfvwyytmpi.com^
 ||pvvkigebunabd.site^
+||pvvyagnkdzmjc.site^
 ||pvwranjflcsmj.online^
 ||pvzesryoifiit.online^
 ||pwaefamkqslht.site^
@@ -97853,7 +97992,6 @@ _480x60-
 ||rcxtaenbaktmr.site^
 ||rcygxjvmjadds.site^
 ||rcylnhskcjngh.online^
-||rcypwmttxjgsj.online^
 ||rdcdzuzowsxnq.website^
 ||rdchdwkqmdhxr.website^
 ||rdduxznjoytvg.online^
@@ -100583,6 +100721,7 @@ _480x60-
 ||steamabundanceslope.com^
 ||steelreproach.com^
 ||steepinterview.pro^
+||stemletlikenedimbalm.cyou^
 ||stemmiqwycap.in^
 ||stenogrelodge.qpon^
 ||stenozpanawoc.website^
@@ -102023,6 +102162,7 @@ _480x60-
 ||trackvoluum.com^
 ||traditionalboycottflung.com^
 ||traditionblindness.com^
+||traesryjrwjpl.online^
 ||traffic.club^
 ||trafficborder.com^
 ||traffly.net^
@@ -103560,6 +103700,7 @@ _480x60-
 ||vbmxorkseftlr.online^
 ||vbnji2n837hiogntp6t.cfd^
 ||vbnritbsiqqar.online^
+||vbputwkixmbhw.space^
 ||vbrwcskfihyeg.site^
 ||vbsrpojnzuktp.online^
 ||vbtshsllbrftg.space^
@@ -104507,6 +104648,7 @@ _480x60-
 ||wdgqejreywujj.online^
 ||wdgqhgmczfdrb.website^
 ||wdhmuogajihlw.site^
+||wdikfhmelxuto.com^
 ||wdjpyrldiqgwe.online^
 ||wdjtyigmvcgtx.space^
 ||wdlkmflaisegx.site^
@@ -105051,6 +105193,7 @@ _480x60-
 ||worqzcrxiwuob.online^
 ||worried-advantage.com^
 ||worrisomegold.com^
+||worrisomepractice.com^
 ||worrycuriositymafia.com^
 ||worse-industry.pro^
 ||worstpacifyflames.com^
@@ -106339,7 +106482,6 @@ _480x60-
 ||yjlkcpxjdzlfb.site^
 ||yjonbxthuxllt.website^
 ||yjopmnjbxlgys.site^
-||yjorrx61773427jni5n99z6pt7fyiz68ewyipvk.rest^
 ||yjotqzesimahl.online^
 ||yjpehuogudsoy.site^
 ||yjrhhbqxj65yy1r.rest^
@@ -107006,7 +107148,6 @@ _480x60-
 ||zhyhadnrqzpcd.site^
 ||zhzewgbwymarz.site^
 ||zi8ivy4b0c7l.com^
-||ziabkguxbxmjy.site^
 ||zibkqosgvtopd.website^
 ||ziblo.cloud^
 ||zicwghowpuhbj.website^
@@ -109824,6 +109965,7 @@ _480x60-
 ||emotomalf.com^$popup
 ||endlessloveonline.online^$popup
 ||endorico.com^$popup
+||eng45.com^$popup
 ||enloweb.com^$popup
 ||enrtx.com^$popup
 ||entainpartners.com^$popup,third-party
@@ -114130,8 +114272,6 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||streamoupload.*/api/spots/$script
 ||streams.tv/js/slidingbanner.js
 ||strtpe.link/ppmain.js
-||stuff.co.nz/static/adnostic/
-||stuff.co.nz/static/stuff-adfliction/
 ||sundayobserver.lk/sites/default/files/pictures/COVID19-Flash-1_0.gif
 ||supabase.co/rest/v1/prmos_$domain=eloshapes.com
 ||surfmusic.de/anz
